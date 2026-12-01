@@ -88,11 +88,6 @@ int CPlayer::Action(const ObjList& base, ObjList& add_base)
 		if ((CheckHitKey(KEY_INPUT_SPACE) || (PAD_INFO & PAD_INPUT_1)) && (!key[(PAD_INFO & PAD_INPUT_1)] &&!key[KEY_INPUT_SPACE])) {
 			//SE
 			PlaySoundMem(player_att_SE, DX_PLAYTYPE_BACK);
-			switch (NowUseWeaponID)
-			{
-			default:
-				break;
-			}
 			Attack(add_base);
 			//UŒ‚Œã‚Ìd’¼ƒtƒŒ[ƒ€‚ğİ’è
 			att_frame = 13;

@@ -66,7 +66,7 @@ int CNet_Player::Action(const ObjList& base, ObjList& add_base)
 	//攻撃処理
 	if (old_attackCount != data->attackCount) {
 		//送信されたアタックカウントが異なる場合攻撃
-		add_base.push_back(make_unique<CSword>(pos, data->dir, data->WeaponNo, data->damage, map));
+		Attack(add_base);
 		//アタックカウントを更新
 		old_attackCount = data->attackCount;
 	}
@@ -164,18 +164,18 @@ void CNet_Player::Draw()
 
 void CNet_Player::Attack(ObjList& add_base)
 {
-	WeaponID w_no = (WeaponID)NowUseWeaponID;
+	WeaponID w_no = (WeaponID)data->WeaponID;
 	//武器種毎に攻撃の挙動を変化させる
 	switch (w_no)
 	{
 	case WeaponID::SWORD:
-		add_base.push_back(make_unique<CSword>(pos, Dir, NowUseWeaponNo, calc_damage, map));
+		add_base.push_back(make_unique<CSword>(pos, data->dir, data->WeaponNo, data->damage, map));
 		break;
 	case WeaponID::BOW:
-		add_base.push_back(make_unique<CBow>(pos, old_vec, NowUseWeaponNo, calc_damage, map));
+		add_base.push_back(make_unique<CBow>(pos, data->ShotDir, data->WeaponNo, data->damage, map));
 		break;
 	case WeaponID::MAGIC:
-		add_base.push_back(make_unique<CMagic>(pos, old_vec, NowUseWeaponNo, calc_damage, map));
+		add_base.push_back(make_unique<CMagic>(pos, data->ShotDir, data->WeaponNo, data->damage, map));
 		break;
 	default:
 		break;

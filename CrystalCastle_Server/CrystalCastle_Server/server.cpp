@@ -65,6 +65,7 @@ void CServer::Receive()
 			PLAYER[i].playerData.HP = data.HP;
 			PLAYER[i].playerData.damage = data.damage;
 			PLAYER[i].playerData.attackCount = data.attackCount;
+			PLAYER[i].playerData.ShotDir = data.ShotDir;
 		}
 	}
 }
@@ -118,6 +119,7 @@ void CServer::SendAll(const ObjList& base)
 		PLAYER[0].playerData.HP = p->hp;
 		PLAYER[0].playerData.damage = p->calc_damage;
 		PLAYER[0].playerData.attackCount = p->attackCount;
+		PLAYER[0].playerData.ShotDir = p->old_vec;
 	}
 
 	//接続中のプレイヤー情報を送信データにコピー

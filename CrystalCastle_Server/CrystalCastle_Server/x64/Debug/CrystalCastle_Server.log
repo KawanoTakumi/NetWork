@@ -584,8 +584,7 @@ C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Server\CrystalCastle_Serve
 C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Server\CrystalCastle_Server\objBase.h(115,47): warning C4244: 'return': 'double' から 'int' への変換です。データが失われる可能性があります。
   (ソース ファイル 'player.cpp' をコンパイルしています)
   
-C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Server\CrystalCastle_Server\player.cpp(95,4): warning C4065: switch 文に 'default' はありますが 'case' ラベルがありません。
-C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Server\CrystalCastle_Server\player.cpp(212,26): warning C4244: '=': 'double' から 'int' への変換です。データが失われる可能性があります。
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Server\CrystalCastle_Server\player.cpp(207,26): warning C4244: '=': 'double' から 'int' への変換です。データが失われる可能性があります。
   server.cpp
 C:\dxlib\DxLib.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
   (ソース ファイル 'server.cpp' をコンパイルしています)

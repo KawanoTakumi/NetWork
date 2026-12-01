@@ -15,6 +15,8 @@ struct PlayerSendData {
 	// •Šíí
 	int WeaponID{ -1 };
 	int WeaponNo{ -1 };
+	//”­Ë•ûŒü
+	Vector ShotDir{ 0,0 };
 	// HP
 	int HP{ -1 };
 	//UŒ‚—Í
@@ -34,6 +36,8 @@ struct PlayerData {
 	// •Šíí
 	int WeaponID{ -1 };
 	int WeaponNo{ -1 };
+	//”­Ë•ûŒü
+	Vector ShotDir{ 0,0 };
 	// HP
 	int HP{ -1 };
 	//UŒ‚—Í
