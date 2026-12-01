@@ -46,7 +46,33 @@ int CNet_Player::Action(const ObjList& base, ObjList& add_base)
 	//補完して移動(毎フレーム２０％ずつ近づける)
 	pos.x += (data->pos.x - pos.x) * 0.2f;
 	pos.y += (data->pos.y - pos.y) * 0.2f;
-	//pos = data->pos;
+	
+	//向きに応じて切り取り位置を変更
+	if (data->dir == (int)DIR::DOWN) {
+		sprite.cutY = 32;
+	}
+	else if (data->dir == (int)DIR::UP) {
+		sprite.cutY = 0;
+	}
+	else {
+		//左右
+		sprite.LR_reverse_flag = true;
+		if (data->dir >= (int)DIR::LEFT_DOWN && data->dir <= (int)DIR::LEFT_UP)
+			sprite.LR_reverse_flag = false;
+
+		sprite.cutY = 64;
+	}
+
+	//攻撃処理
+	if (old_attackCount != data->attackCount) {
+		//送信されたアタックカウントが異なる場合攻撃
+		add_base.push_back(make_unique<CSword>(pos, data->dir, data->WeaponNo, data->damage, map));
+		//アタックカウントを更新
+		old_attackCount = data->attackCount;
+	}
+
+	hp = data->HP;
+
 	return 0;
 }
 

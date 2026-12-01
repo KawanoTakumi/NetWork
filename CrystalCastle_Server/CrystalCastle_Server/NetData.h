@@ -11,14 +11,16 @@ struct PlayerSendData {
 	// 位置情報
 	Point pos;
 	// 向き
-	int Dir{ -1 };
+	int dir{ -1 };
 	// 武器種
 	int WeaponID{ -1 };
 	int WeaponNo{ -1 };
 	// HP
 	int HP{ -1 };
 	//攻撃力
-	int attack{ -1 };
+	int damage{ -1 };
+	//攻撃カウンタ
+	int attackCount{ 0 };
 };
 
 //プレイヤーデータ
@@ -28,14 +30,16 @@ struct PlayerData {
 	// 位置情報
 	Point pos{ 0,0 };
 	// 向き
-	int Dir{ -1 };
+	int dir{ (int)DIR::DOWN };
 	// 武器種
 	int WeaponID{ -1 };
 	int WeaponNo{ -1 };
 	// HP
 	int HP{ -1 };
 	//攻撃力
-	int attack{ -1 };
+	int damage{ -1 };
+	//攻撃カウンタ
+	int attackCount{ 0 };
 	//接続状態
 	NetState netState{ NetState::CONNECTED };
 };

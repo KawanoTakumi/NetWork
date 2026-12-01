@@ -94,7 +94,9 @@ int CPlayer::Action(const ObjList& base, ObjList& add_base)
 				break;
 			}
 			Attack(add_base);
+			//攻撃後の硬直フレームを設定
 			att_frame = 13;
+			//アタックカウンター加算
 			attackCount++;
 		}
 	}

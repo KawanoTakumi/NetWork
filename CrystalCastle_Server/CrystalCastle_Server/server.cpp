@@ -59,6 +59,12 @@ void CServer::Receive()
 
 			//受信したデータをプレイヤー情報へ反映
 			PLAYER[i].playerData.pos = data.pos;
+			PLAYER[i].playerData.dir = data.dir;
+			PLAYER[i].playerData.WeaponID = data.WeaponID;
+			PLAYER[i].playerData.WeaponNo = data.WeaponNo;
+			PLAYER[i].playerData.HP = data.HP;
+			PLAYER[i].playerData.damage = data.damage;
+			PLAYER[i].playerData.attackCount = data.attackCount;
 		}
 	}
 }
@@ -106,6 +112,12 @@ void CServer::SendAll(const ObjList& base)
 	if (p) {
 		PLAYER[0].playerData.PlayerID = 0;
 		PLAYER[0].playerData.pos = p->pos;
+		PLAYER[0].playerData.dir = p->Dir;
+		PLAYER[0].playerData.WeaponID = p->NowUseWeaponID;
+		PLAYER[0].playerData.WeaponNo = p->NowUseWeaponNo;
+		PLAYER[0].playerData.HP = p->hp;
+		PLAYER[0].playerData.damage = p->calc_damage;
+		PLAYER[0].playerData.attackCount = p->attackCount;
 	}
 
 	//接続中のプレイヤー情報を送信データにコピー

@@ -16,13 +16,11 @@ public:
 	//通信で受信したプレイヤーデータを参照
 	PlayerData* data{ nullptr };
 
+	//アタックカウンター
+	int old_attackCount{ 0 };
+
 	//キーの状態保存
 	char key[256]{ 0 };
-
-	//攻撃中フレーム
-	int att_frame{ 0 };
-	//攻撃カウント
-	int attackCount{ 0 };
 
 	//レベル
 	int lv{ 1 };

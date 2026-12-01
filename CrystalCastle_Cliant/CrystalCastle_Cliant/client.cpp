@@ -47,14 +47,16 @@ void CClient::Send(const ObjList& base)
 		//プレイヤーの位置をコピー
 		data.pos = player->pos;
 		//プレイヤーの向き
-		data.Dir = player->Dir;
+		data.dir = player->Dir;
 		//現在の武器種
 		data.WeaponID = player->NowUseWeaponID;
 		data.WeaponNo = player->NowUseWeaponNo;
 		//プレイヤーのHP
 		data.HP = player->hp;
 		//プレイヤーの現在の攻撃力
-		
+		data.damage = player->calc_damage;
+		//攻撃カウンタ
+		data.attackCount = player->attackCount;
 	}
 	//送信用のバッファにコピー
 	memcpy_s(str, sizeof(PlayerSendData), &data, sizeof(PlayerSendData));

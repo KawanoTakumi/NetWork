@@ -1,4 +1,1320 @@
-﻿  game.cpp
+﻿  BossBase.cpp
+C:\dxlib\DxLib.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'BossBase.cpp' をコンパイルしています)
+  
+C:\dxlib\DxCompileConfig.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'BossBase.cpp' をコンパイルしています)
+  
+C:\dxlib\DxDataType.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'BossBase.cpp' をコンパイルしています)
+  
+C:\dxlib\DxCompileConfig.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'BossBase.cpp' をコンパイルしています)
+  
+C:\dxlib\DxDataTypeWin.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'BossBase.cpp' をコンパイルしています)
+  
+C:\dxlib\DxCompileConfig.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'BossBase.cpp' をコンパイルしています)
+  
+C:\dxlib\DxDataTypeWin.h(443,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'BossBase.cpp' をコンパイルしています)
+  
+C:\dxlib\DxDataTypeWin.h(1089,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'BossBase.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(406,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'BossBase.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(803,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'BossBase.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(1328,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'BossBase.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(1842,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'BossBase.cpp' をコンパイルしています)
+  
+C:\dxlib\DxFunctionWin.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'BossBase.cpp' をコンパイルしています)
+  
+C:\dxlib\DxFunctionWin.h(155,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'BossBase.cpp' をコンパイルしています)
+  
+C:\dxlib\DxFunctionWin.h(337,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'BossBase.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(2183,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'BossBase.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(2377,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'BossBase.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(2572,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'BossBase.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(2716,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'BossBase.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(2821,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'BossBase.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(2954,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'BossBase.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3064,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'BossBase.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3242,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'BossBase.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3381,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'BossBase.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3544,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'BossBase.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3735,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'BossBase.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3844,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'BossBase.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3931,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'BossBase.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(4080,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'BossBase.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(4586,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'BossBase.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(4750,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'BossBase.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(4917,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'BossBase.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(5069,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'BossBase.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(5258,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'BossBase.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(5396,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'BossBase.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(5581,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'BossBase.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(38,7): warning C4244: '引数': 'float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'BossBase.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(38,4): warning C4244: '引数': 'float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'BossBase.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(55,9): warning C4244: '引数': 'const float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'BossBase.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(55,5): warning C4244: '引数': 'const float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'BossBase.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(52,6): warning C4244: '引数': 'float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'BossBase.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(52,4): warning C4244: '引数': 'float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'BossBase.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(68,10): warning C4244: '引数': 'const float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'BossBase.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(68,5): warning C4244: '引数': 'const float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'BossBase.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(65,7): warning C4244: '引数': 'float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'BossBase.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(65,4): warning C4244: '引数': 'float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'BossBase.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(114,45): warning C4244: 'return': 'double' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'BossBase.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(115,47): warning C4244: 'return': 'double' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'BossBase.cpp' をコンパイルしています)
+  
+  bow.cpp
+C:\dxlib\DxLib.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'bow.cpp' をコンパイルしています)
+  
+C:\dxlib\DxCompileConfig.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'bow.cpp' をコンパイルしています)
+  
+C:\dxlib\DxDataType.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'bow.cpp' をコンパイルしています)
+  
+C:\dxlib\DxCompileConfig.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'bow.cpp' をコンパイルしています)
+  
+C:\dxlib\DxDataTypeWin.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'bow.cpp' をコンパイルしています)
+  
+C:\dxlib\DxCompileConfig.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'bow.cpp' をコンパイルしています)
+  
+C:\dxlib\DxDataTypeWin.h(443,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'bow.cpp' をコンパイルしています)
+  
+C:\dxlib\DxDataTypeWin.h(1089,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'bow.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(406,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'bow.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(803,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'bow.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(1328,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'bow.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(1842,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'bow.cpp' をコンパイルしています)
+  
+C:\dxlib\DxFunctionWin.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'bow.cpp' をコンパイルしています)
+  
+C:\dxlib\DxFunctionWin.h(155,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'bow.cpp' をコンパイルしています)
+  
+C:\dxlib\DxFunctionWin.h(337,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'bow.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(2183,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'bow.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(2377,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'bow.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(2572,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'bow.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(2716,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'bow.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(2821,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'bow.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(2954,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'bow.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3064,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'bow.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3242,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'bow.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3381,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'bow.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3544,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'bow.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3735,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'bow.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3844,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'bow.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3931,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'bow.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(4080,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'bow.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(4586,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'bow.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(4750,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'bow.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(4917,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'bow.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(5069,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'bow.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(5258,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'bow.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(5396,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'bow.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(5581,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'bow.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(38,7): warning C4244: '引数': 'float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'bow.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(38,4): warning C4244: '引数': 'float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'bow.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(55,9): warning C4244: '引数': 'const float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'bow.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(55,5): warning C4244: '引数': 'const float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'bow.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(52,6): warning C4244: '引数': 'float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'bow.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(52,4): warning C4244: '引数': 'float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'bow.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(68,10): warning C4244: '引数': 'const float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'bow.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(68,5): warning C4244: '引数': 'const float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'bow.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(65,7): warning C4244: '引数': 'float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'bow.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(65,4): warning C4244: '引数': 'float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'bow.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(114,45): warning C4244: 'return': 'double' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'bow.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(115,47): warning C4244: 'return': 'double' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'bow.cpp' をコンパイルしています)
+  
+  clear.cpp
+C:\dxlib\DxLib.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'clear.cpp' をコンパイルしています)
+  
+C:\dxlib\DxCompileConfig.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'clear.cpp' をコンパイルしています)
+  
+C:\dxlib\DxDataType.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'clear.cpp' をコンパイルしています)
+  
+C:\dxlib\DxCompileConfig.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'clear.cpp' をコンパイルしています)
+  
+C:\dxlib\DxDataTypeWin.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'clear.cpp' をコンパイルしています)
+  
+C:\dxlib\DxCompileConfig.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'clear.cpp' をコンパイルしています)
+  
+C:\dxlib\DxDataTypeWin.h(443,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'clear.cpp' をコンパイルしています)
+  
+C:\dxlib\DxDataTypeWin.h(1089,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'clear.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(406,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'clear.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(803,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'clear.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(1328,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'clear.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(1842,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'clear.cpp' をコンパイルしています)
+  
+C:\dxlib\DxFunctionWin.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'clear.cpp' をコンパイルしています)
+  
+C:\dxlib\DxFunctionWin.h(155,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'clear.cpp' をコンパイルしています)
+  
+C:\dxlib\DxFunctionWin.h(337,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'clear.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(2183,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'clear.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(2377,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'clear.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(2572,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'clear.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(2716,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'clear.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(2821,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'clear.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(2954,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'clear.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3064,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'clear.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3242,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'clear.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3381,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'clear.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3544,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'clear.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3735,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'clear.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3844,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'clear.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3931,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'clear.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(4080,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'clear.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(4586,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'clear.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(4750,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'clear.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(4917,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'clear.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(5069,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'clear.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(5258,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'clear.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(5396,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'clear.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(5581,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'clear.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(38,7): warning C4244: '引数': 'float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'clear.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(38,4): warning C4244: '引数': 'float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'clear.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(55,9): warning C4244: '引数': 'const float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'clear.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(55,5): warning C4244: '引数': 'const float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'clear.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(52,6): warning C4244: '引数': 'float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'clear.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(52,4): warning C4244: '引数': 'float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'clear.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(68,10): warning C4244: '引数': 'const float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'clear.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(68,5): warning C4244: '引数': 'const float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'clear.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(65,7): warning C4244: '引数': 'float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'clear.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(65,4): warning C4244: '引数': 'float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'clear.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(114,45): warning C4244: 'return': 'double' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'clear.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(115,47): warning C4244: 'return': 'double' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'clear.cpp' をコンパイルしています)
+  
+  client.cpp
+C:\dxlib\DxLib.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'client.cpp' をコンパイルしています)
+  
+C:\dxlib\DxCompileConfig.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'client.cpp' をコンパイルしています)
+  
+C:\dxlib\DxDataType.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'client.cpp' をコンパイルしています)
+  
+C:\dxlib\DxCompileConfig.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'client.cpp' をコンパイルしています)
+  
+C:\dxlib\DxDataTypeWin.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'client.cpp' をコンパイルしています)
+  
+C:\dxlib\DxCompileConfig.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'client.cpp' をコンパイルしています)
+  
+C:\dxlib\DxDataTypeWin.h(443,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'client.cpp' をコンパイルしています)
+  
+C:\dxlib\DxDataTypeWin.h(1089,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'client.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(406,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'client.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(803,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'client.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(1328,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'client.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(1842,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'client.cpp' をコンパイルしています)
+  
+C:\dxlib\DxFunctionWin.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'client.cpp' をコンパイルしています)
+  
+C:\dxlib\DxFunctionWin.h(155,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'client.cpp' をコンパイルしています)
+  
+C:\dxlib\DxFunctionWin.h(337,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'client.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(2183,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'client.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(2377,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'client.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(2572,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'client.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(2716,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'client.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(2821,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'client.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(2954,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'client.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3064,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'client.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3242,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'client.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3381,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'client.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3544,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'client.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3735,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'client.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3844,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'client.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3931,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'client.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(4080,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'client.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(4586,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'client.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(4750,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'client.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(4917,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'client.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(5069,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'client.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(5258,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'client.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(5396,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'client.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(5581,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'client.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(38,7): warning C4244: '引数': 'float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'client.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(38,4): warning C4244: '引数': 'float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'client.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(55,9): warning C4244: '引数': 'const float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'client.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(55,5): warning C4244: '引数': 'const float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'client.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(52,6): warning C4244: '引数': 'float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'client.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(52,4): warning C4244: '引数': 'float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'client.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(68,10): warning C4244: '引数': 'const float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'client.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(68,5): warning C4244: '引数': 'const float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'client.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(65,7): warning C4244: '引数': 'float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'client.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(65,4): warning C4244: '引数': 'float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'client.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(114,45): warning C4244: 'return': 'double' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'client.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(115,47): warning C4244: 'return': 'double' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'client.cpp' をコンパイルしています)
+  
+  EnemyProjectile.cpp
+C:\dxlib\DxLib.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'EnemyProjectile.cpp' をコンパイルしています)
+  
+C:\dxlib\DxCompileConfig.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'EnemyProjectile.cpp' をコンパイルしています)
+  
+C:\dxlib\DxDataType.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'EnemyProjectile.cpp' をコンパイルしています)
+  
+C:\dxlib\DxCompileConfig.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'EnemyProjectile.cpp' をコンパイルしています)
+  
+C:\dxlib\DxDataTypeWin.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'EnemyProjectile.cpp' をコンパイルしています)
+  
+C:\dxlib\DxCompileConfig.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'EnemyProjectile.cpp' をコンパイルしています)
+  
+C:\dxlib\DxDataTypeWin.h(443,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'EnemyProjectile.cpp' をコンパイルしています)
+  
+C:\dxlib\DxDataTypeWin.h(1089,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'EnemyProjectile.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(406,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'EnemyProjectile.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(803,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'EnemyProjectile.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(1328,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'EnemyProjectile.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(1842,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'EnemyProjectile.cpp' をコンパイルしています)
+  
+C:\dxlib\DxFunctionWin.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'EnemyProjectile.cpp' をコンパイルしています)
+  
+C:\dxlib\DxFunctionWin.h(155,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'EnemyProjectile.cpp' をコンパイルしています)
+  
+C:\dxlib\DxFunctionWin.h(337,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'EnemyProjectile.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(2183,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'EnemyProjectile.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(2377,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'EnemyProjectile.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(2572,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'EnemyProjectile.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(2716,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'EnemyProjectile.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(2821,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'EnemyProjectile.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(2954,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'EnemyProjectile.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3064,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'EnemyProjectile.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3242,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'EnemyProjectile.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3381,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'EnemyProjectile.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3544,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'EnemyProjectile.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3735,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'EnemyProjectile.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3844,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'EnemyProjectile.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3931,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'EnemyProjectile.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(4080,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'EnemyProjectile.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(4586,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'EnemyProjectile.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(4750,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'EnemyProjectile.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(4917,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'EnemyProjectile.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(5069,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'EnemyProjectile.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(5258,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'EnemyProjectile.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(5396,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'EnemyProjectile.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(5581,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'EnemyProjectile.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(38,7): warning C4244: '引数': 'float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'EnemyProjectile.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(38,4): warning C4244: '引数': 'float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'EnemyProjectile.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(55,9): warning C4244: '引数': 'const float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'EnemyProjectile.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(55,5): warning C4244: '引数': 'const float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'EnemyProjectile.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(52,6): warning C4244: '引数': 'float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'EnemyProjectile.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(52,4): warning C4244: '引数': 'float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'EnemyProjectile.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(68,10): warning C4244: '引数': 'const float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'EnemyProjectile.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(68,5): warning C4244: '引数': 'const float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'EnemyProjectile.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(65,7): warning C4244: '引数': 'float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'EnemyProjectile.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(65,4): warning C4244: '引数': 'float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'EnemyProjectile.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(114,45): warning C4244: 'return': 'double' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'EnemyProjectile.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(115,47): warning C4244: 'return': 'double' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'EnemyProjectile.cpp' をコンパイルしています)
+  
+  expItem.cpp
+C:\dxlib\DxLib.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'expItem.cpp' をコンパイルしています)
+  
+C:\dxlib\DxCompileConfig.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'expItem.cpp' をコンパイルしています)
+  
+C:\dxlib\DxDataType.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'expItem.cpp' をコンパイルしています)
+  
+C:\dxlib\DxCompileConfig.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'expItem.cpp' をコンパイルしています)
+  
+C:\dxlib\DxDataTypeWin.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'expItem.cpp' をコンパイルしています)
+  
+C:\dxlib\DxCompileConfig.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'expItem.cpp' をコンパイルしています)
+  
+C:\dxlib\DxDataTypeWin.h(443,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'expItem.cpp' をコンパイルしています)
+  
+C:\dxlib\DxDataTypeWin.h(1089,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'expItem.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(406,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'expItem.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(803,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'expItem.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(1328,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'expItem.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(1842,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'expItem.cpp' をコンパイルしています)
+  
+C:\dxlib\DxFunctionWin.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'expItem.cpp' をコンパイルしています)
+  
+C:\dxlib\DxFunctionWin.h(155,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'expItem.cpp' をコンパイルしています)
+  
+C:\dxlib\DxFunctionWin.h(337,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'expItem.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(2183,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'expItem.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(2377,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'expItem.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(2572,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'expItem.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(2716,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'expItem.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(2821,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'expItem.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(2954,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'expItem.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3064,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'expItem.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3242,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'expItem.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3381,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'expItem.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3544,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'expItem.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3735,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'expItem.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3844,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'expItem.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3931,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'expItem.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(4080,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'expItem.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(4586,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'expItem.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(4750,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'expItem.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(4917,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'expItem.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(5069,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'expItem.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(5258,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'expItem.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(5396,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'expItem.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(5581,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'expItem.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(38,7): warning C4244: '引数': 'float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'expItem.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(38,4): warning C4244: '引数': 'float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'expItem.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(55,9): warning C4244: '引数': 'const float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'expItem.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(55,5): warning C4244: '引数': 'const float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'expItem.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(52,6): warning C4244: '引数': 'float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'expItem.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(52,4): warning C4244: '引数': 'float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'expItem.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(68,10): warning C4244: '引数': 'const float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'expItem.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(68,5): warning C4244: '引数': 'const float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'expItem.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(65,7): warning C4244: '引数': 'float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'expItem.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(65,4): warning C4244: '引数': 'float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'expItem.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(114,45): warning C4244: 'return': 'double' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'expItem.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(115,47): warning C4244: 'return': 'double' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'expItem.cpp' をコンパイルしています)
+  
+  CollisionUpDate.cpp
+C:\dxlib\DxLib.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'CollisionUpDate.cpp' をコンパイルしています)
+  
+C:\dxlib\DxCompileConfig.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'CollisionUpDate.cpp' をコンパイルしています)
+  
+C:\dxlib\DxDataType.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'CollisionUpDate.cpp' をコンパイルしています)
+  
+C:\dxlib\DxCompileConfig.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'CollisionUpDate.cpp' をコンパイルしています)
+  
+C:\dxlib\DxDataTypeWin.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'CollisionUpDate.cpp' をコンパイルしています)
+  
+C:\dxlib\DxCompileConfig.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'CollisionUpDate.cpp' をコンパイルしています)
+  
+C:\dxlib\DxDataTypeWin.h(443,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'CollisionUpDate.cpp' をコンパイルしています)
+  
+C:\dxlib\DxDataTypeWin.h(1089,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'CollisionUpDate.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(406,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'CollisionUpDate.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(803,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'CollisionUpDate.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(1328,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'CollisionUpDate.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(1842,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'CollisionUpDate.cpp' をコンパイルしています)
+  
+C:\dxlib\DxFunctionWin.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'CollisionUpDate.cpp' をコンパイルしています)
+  
+C:\dxlib\DxFunctionWin.h(155,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'CollisionUpDate.cpp' をコンパイルしています)
+  
+C:\dxlib\DxFunctionWin.h(337,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'CollisionUpDate.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(2183,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'CollisionUpDate.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(2377,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'CollisionUpDate.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(2572,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'CollisionUpDate.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(2716,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'CollisionUpDate.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(2821,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'CollisionUpDate.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(2954,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'CollisionUpDate.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3064,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'CollisionUpDate.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3242,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'CollisionUpDate.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3381,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'CollisionUpDate.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3544,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'CollisionUpDate.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3735,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'CollisionUpDate.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3844,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'CollisionUpDate.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3931,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'CollisionUpDate.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(4080,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'CollisionUpDate.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(4586,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'CollisionUpDate.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(4750,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'CollisionUpDate.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(4917,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'CollisionUpDate.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(5069,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'CollisionUpDate.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(5258,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'CollisionUpDate.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(5396,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'CollisionUpDate.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(5581,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'CollisionUpDate.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(38,7): warning C4244: '引数': 'float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'CollisionUpDate.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(38,4): warning C4244: '引数': 'float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'CollisionUpDate.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(55,9): warning C4244: '引数': 'const float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'CollisionUpDate.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(55,5): warning C4244: '引数': 'const float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'CollisionUpDate.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(52,6): warning C4244: '引数': 'float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'CollisionUpDate.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(52,4): warning C4244: '引数': 'float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'CollisionUpDate.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(68,10): warning C4244: '引数': 'const float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'CollisionUpDate.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(68,5): warning C4244: '引数': 'const float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'CollisionUpDate.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(65,7): warning C4244: '引数': 'float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'CollisionUpDate.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(65,4): warning C4244: '引数': 'float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'CollisionUpDate.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(114,45): warning C4244: 'return': 'double' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'CollisionUpDate.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(115,47): warning C4244: 'return': 'double' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'CollisionUpDate.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\CollisionUpDate.cpp(65,13): warning C4244: '初期化中': 'float' から 'int' への変換です。データが失われる可能性があります。
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\CollisionUpDate.cpp(66,29): warning C4244: '引数': 'int' から 'float' への変換です。データが失われる可能性があります。
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\CollisionUpDate.cpp(143,13): warning C4838: 'double' から 'float' への変換には縮小変換が必要です
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\CollisionUpDate.cpp(143,13): warning C4244: '初期化中': 'double' から 'float' への変換です。データが失われる可能性があります。
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\CollisionUpDate.cpp(144,13): warning C4838: 'double' から 'float' への変換には縮小変換が必要です
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\CollisionUpDate.cpp(144,13): warning C4244: '初期化中': 'double' から 'float' への変換です。データが失われる可能性があります。
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\CollisionUpDate.cpp(151,14): warning C4244: '初期化中': 'double' から 'float' への変換です。データが失われる可能性があります。
+  EnemyBase.cpp
+C:\dxlib\DxLib.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'EnemyBase.cpp' をコンパイルしています)
+  
+C:\dxlib\DxCompileConfig.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'EnemyBase.cpp' をコンパイルしています)
+  
+C:\dxlib\DxDataType.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'EnemyBase.cpp' をコンパイルしています)
+  
+C:\dxlib\DxCompileConfig.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'EnemyBase.cpp' をコンパイルしています)
+  
+C:\dxlib\DxDataTypeWin.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'EnemyBase.cpp' をコンパイルしています)
+  
+C:\dxlib\DxCompileConfig.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'EnemyBase.cpp' をコンパイルしています)
+  
+C:\dxlib\DxDataTypeWin.h(443,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'EnemyBase.cpp' をコンパイルしています)
+  
+C:\dxlib\DxDataTypeWin.h(1089,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'EnemyBase.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(406,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'EnemyBase.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(803,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'EnemyBase.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(1328,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'EnemyBase.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(1842,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'EnemyBase.cpp' をコンパイルしています)
+  
+C:\dxlib\DxFunctionWin.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'EnemyBase.cpp' をコンパイルしています)
+  
+C:\dxlib\DxFunctionWin.h(155,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'EnemyBase.cpp' をコンパイルしています)
+  
+C:\dxlib\DxFunctionWin.h(337,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'EnemyBase.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(2183,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'EnemyBase.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(2377,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'EnemyBase.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(2572,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'EnemyBase.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(2716,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'EnemyBase.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(2821,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'EnemyBase.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(2954,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'EnemyBase.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3064,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'EnemyBase.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3242,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'EnemyBase.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3381,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'EnemyBase.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3544,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'EnemyBase.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3735,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'EnemyBase.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3844,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'EnemyBase.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3931,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'EnemyBase.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(4080,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'EnemyBase.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(4586,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'EnemyBase.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(4750,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'EnemyBase.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(4917,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'EnemyBase.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(5069,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'EnemyBase.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(5258,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'EnemyBase.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(5396,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'EnemyBase.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(5581,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'EnemyBase.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(38,7): warning C4244: '引数': 'float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'EnemyBase.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(38,4): warning C4244: '引数': 'float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'EnemyBase.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(55,9): warning C4244: '引数': 'const float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'EnemyBase.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(55,5): warning C4244: '引数': 'const float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'EnemyBase.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(52,6): warning C4244: '引数': 'float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'EnemyBase.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(52,4): warning C4244: '引数': 'float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'EnemyBase.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(68,10): warning C4244: '引数': 'const float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'EnemyBase.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(68,5): warning C4244: '引数': 'const float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'EnemyBase.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(65,7): warning C4244: '引数': 'float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'EnemyBase.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(65,4): warning C4244: '引数': 'float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'EnemyBase.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(114,45): warning C4244: 'return': 'double' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'EnemyBase.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(115,47): warning C4244: 'return': 'double' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'EnemyBase.cpp' をコンパイルしています)
+  
+  function.cpp
+C:\dxlib\DxLib.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'function.cpp' をコンパイルしています)
+  
+C:\dxlib\DxCompileConfig.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'function.cpp' をコンパイルしています)
+  
+C:\dxlib\DxDataType.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'function.cpp' をコンパイルしています)
+  
+C:\dxlib\DxCompileConfig.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'function.cpp' をコンパイルしています)
+  
+C:\dxlib\DxDataTypeWin.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'function.cpp' をコンパイルしています)
+  
+C:\dxlib\DxCompileConfig.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'function.cpp' をコンパイルしています)
+  
+C:\dxlib\DxDataTypeWin.h(443,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'function.cpp' をコンパイルしています)
+  
+C:\dxlib\DxDataTypeWin.h(1089,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'function.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(406,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'function.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(803,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'function.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(1328,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'function.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(1842,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'function.cpp' をコンパイルしています)
+  
+C:\dxlib\DxFunctionWin.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'function.cpp' をコンパイルしています)
+  
+C:\dxlib\DxFunctionWin.h(155,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'function.cpp' をコンパイルしています)
+  
+C:\dxlib\DxFunctionWin.h(337,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'function.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(2183,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'function.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(2377,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'function.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(2572,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'function.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(2716,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'function.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(2821,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'function.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(2954,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'function.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3064,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'function.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3242,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'function.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3381,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'function.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3544,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'function.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3735,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'function.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3844,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'function.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3931,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'function.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(4080,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'function.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(4586,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'function.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(4750,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'function.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(4917,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'function.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(5069,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'function.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(5258,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'function.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(5396,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'function.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(5581,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'function.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(38,7): warning C4244: '引数': 'float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'function.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(38,4): warning C4244: '引数': 'float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'function.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(55,9): warning C4244: '引数': 'const float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'function.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(55,5): warning C4244: '引数': 'const float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'function.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(52,6): warning C4244: '引数': 'float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'function.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(52,4): warning C4244: '引数': 'float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'function.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(68,10): warning C4244: '引数': 'const float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'function.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(68,5): warning C4244: '引数': 'const float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'function.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(65,7): warning C4244: '引数': 'float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'function.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(65,4): warning C4244: '引数': 'float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'function.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(114,45): warning C4244: 'return': 'double' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'function.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(115,47): warning C4244: 'return': 'double' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'function.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\function.cpp(34,8): warning C4244: '初期化中': 'float' から 'int' への変換です。データが失われる可能性があります。
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\function.cpp(35,8): warning C4244: '初期化中': 'float' から 'int' への変換です。データが失われる可能性があります。
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\function.cpp(62,8): warning C4244: '初期化中': 'float' から 'int' への変換です。データが失われる可能性があります。
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\function.cpp(63,8): warning C4244: '初期化中': 'float' から 'int' への変換です。データが失われる可能性があります。
+  game.cpp
 C:\dxlib\DxLib.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
   (ソース ファイル 'game.cpp' をコンパイルしています)
   
@@ -148,4 +1464,1767 @@ C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Clian
 C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\game.cpp(48,29): warning C4244: '=': 'int' から 'float' への変換です。データが失われる可能性があります。
 C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\game.cpp(49,29): warning C4244: '=': 'int' から 'float' への変換です。データが失われる可能性があります。
 C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\game.cpp(136,37): warning C4267: '引数': 'size_t' から 'int' に変換しました。データが失われているかもしれません。
+  healitem.cpp
+C:\dxlib\DxLib.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'healitem.cpp' をコンパイルしています)
+  
+C:\dxlib\DxCompileConfig.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'healitem.cpp' をコンパイルしています)
+  
+C:\dxlib\DxDataType.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'healitem.cpp' をコンパイルしています)
+  
+C:\dxlib\DxCompileConfig.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'healitem.cpp' をコンパイルしています)
+  
+C:\dxlib\DxDataTypeWin.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'healitem.cpp' をコンパイルしています)
+  
+C:\dxlib\DxCompileConfig.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'healitem.cpp' をコンパイルしています)
+  
+C:\dxlib\DxDataTypeWin.h(443,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'healitem.cpp' をコンパイルしています)
+  
+C:\dxlib\DxDataTypeWin.h(1089,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'healitem.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(406,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'healitem.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(803,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'healitem.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(1328,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'healitem.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(1842,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'healitem.cpp' をコンパイルしています)
+  
+C:\dxlib\DxFunctionWin.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'healitem.cpp' をコンパイルしています)
+  
+C:\dxlib\DxFunctionWin.h(155,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'healitem.cpp' をコンパイルしています)
+  
+C:\dxlib\DxFunctionWin.h(337,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'healitem.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(2183,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'healitem.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(2377,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'healitem.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(2572,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'healitem.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(2716,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'healitem.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(2821,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'healitem.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(2954,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'healitem.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3064,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'healitem.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3242,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'healitem.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3381,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'healitem.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3544,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'healitem.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3735,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'healitem.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3844,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'healitem.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3931,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'healitem.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(4080,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'healitem.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(4586,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'healitem.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(4750,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'healitem.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(4917,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'healitem.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(5069,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'healitem.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(5258,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'healitem.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(5396,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'healitem.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(5581,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'healitem.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(38,7): warning C4244: '引数': 'float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'healitem.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(38,4): warning C4244: '引数': 'float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'healitem.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(55,9): warning C4244: '引数': 'const float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'healitem.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(55,5): warning C4244: '引数': 'const float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'healitem.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(52,6): warning C4244: '引数': 'float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'healitem.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(52,4): warning C4244: '引数': 'float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'healitem.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(68,10): warning C4244: '引数': 'const float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'healitem.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(68,5): warning C4244: '引数': 'const float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'healitem.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(65,7): warning C4244: '引数': 'float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'healitem.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(65,4): warning C4244: '引数': 'float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'healitem.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(114,45): warning C4244: 'return': 'double' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'healitem.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(115,47): warning C4244: 'return': 'double' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'healitem.cpp' をコンパイルしています)
+  
+  magic.cpp
+C:\dxlib\DxLib.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'magic.cpp' をコンパイルしています)
+  
+C:\dxlib\DxCompileConfig.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'magic.cpp' をコンパイルしています)
+  
+C:\dxlib\DxDataType.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'magic.cpp' をコンパイルしています)
+  
+C:\dxlib\DxCompileConfig.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'magic.cpp' をコンパイルしています)
+  
+C:\dxlib\DxDataTypeWin.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'magic.cpp' をコンパイルしています)
+  
+C:\dxlib\DxCompileConfig.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'magic.cpp' をコンパイルしています)
+  
+C:\dxlib\DxDataTypeWin.h(443,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'magic.cpp' をコンパイルしています)
+  
+C:\dxlib\DxDataTypeWin.h(1089,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'magic.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(406,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'magic.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(803,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'magic.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(1328,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'magic.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(1842,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'magic.cpp' をコンパイルしています)
+  
+C:\dxlib\DxFunctionWin.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'magic.cpp' をコンパイルしています)
+  
+C:\dxlib\DxFunctionWin.h(155,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'magic.cpp' をコンパイルしています)
+  
+C:\dxlib\DxFunctionWin.h(337,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'magic.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(2183,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'magic.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(2377,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'magic.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(2572,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'magic.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(2716,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'magic.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(2821,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'magic.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(2954,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'magic.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3064,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'magic.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3242,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'magic.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3381,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'magic.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3544,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'magic.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3735,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'magic.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3844,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'magic.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3931,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'magic.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(4080,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'magic.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(4586,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'magic.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(4750,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'magic.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(4917,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'magic.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(5069,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'magic.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(5258,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'magic.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(5396,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'magic.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(5581,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'magic.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(38,7): warning C4244: '引数': 'float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'magic.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(38,4): warning C4244: '引数': 'float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'magic.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(55,9): warning C4244: '引数': 'const float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'magic.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(55,5): warning C4244: '引数': 'const float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'magic.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(52,6): warning C4244: '引数': 'float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'magic.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(52,4): warning C4244: '引数': 'float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'magic.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(68,10): warning C4244: '引数': 'const float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'magic.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(68,5): warning C4244: '引数': 'const float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'magic.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(65,7): warning C4244: '引数': 'float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'magic.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(65,4): warning C4244: '引数': 'float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'magic.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(114,45): warning C4244: 'return': 'double' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'magic.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(115,47): warning C4244: 'return': 'double' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'magic.cpp' をコンパイルしています)
+  
+  main.cpp
+C:\dxlib\DxLib.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'main.cpp' をコンパイルしています)
+  
+C:\dxlib\DxCompileConfig.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'main.cpp' をコンパイルしています)
+  
+C:\dxlib\DxDataType.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'main.cpp' をコンパイルしています)
+  
+C:\dxlib\DxCompileConfig.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'main.cpp' をコンパイルしています)
+  
+C:\dxlib\DxDataTypeWin.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'main.cpp' をコンパイルしています)
+  
+C:\dxlib\DxCompileConfig.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'main.cpp' をコンパイルしています)
+  
+C:\dxlib\DxDataTypeWin.h(443,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'main.cpp' をコンパイルしています)
+  
+C:\dxlib\DxDataTypeWin.h(1089,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'main.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(406,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'main.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(803,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'main.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(1328,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'main.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(1842,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'main.cpp' をコンパイルしています)
+  
+C:\dxlib\DxFunctionWin.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'main.cpp' をコンパイルしています)
+  
+C:\dxlib\DxFunctionWin.h(155,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'main.cpp' をコンパイルしています)
+  
+C:\dxlib\DxFunctionWin.h(337,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'main.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(2183,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'main.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(2377,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'main.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(2572,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'main.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(2716,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'main.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(2821,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'main.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(2954,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'main.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3064,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'main.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3242,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'main.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3381,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'main.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3544,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'main.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3735,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'main.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3844,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'main.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3931,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'main.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(4080,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'main.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(4586,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'main.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(4750,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'main.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(4917,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'main.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(5069,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'main.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(5258,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'main.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(5396,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'main.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(5581,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'main.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(38,7): warning C4244: '引数': 'float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'main.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(38,4): warning C4244: '引数': 'float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'main.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(55,9): warning C4244: '引数': 'const float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'main.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(55,5): warning C4244: '引数': 'const float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'main.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(52,6): warning C4244: '引数': 'float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'main.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(52,4): warning C4244: '引数': 'float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'main.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(68,10): warning C4244: '引数': 'const float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'main.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(68,5): warning C4244: '引数': 'const float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'main.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(65,7): warning C4244: '引数': 'float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'main.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(65,4): warning C4244: '引数': 'float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'main.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(114,45): warning C4244: 'return': 'double' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'main.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(115,47): warning C4244: 'return': 'double' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'main.cpp' をコンパイルしています)
+  
+  map.cpp
+C:\dxlib\DxLib.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'map.cpp' をコンパイルしています)
+  
+C:\dxlib\DxCompileConfig.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'map.cpp' をコンパイルしています)
+  
+C:\dxlib\DxDataType.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'map.cpp' をコンパイルしています)
+  
+C:\dxlib\DxCompileConfig.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'map.cpp' をコンパイルしています)
+  
+C:\dxlib\DxDataTypeWin.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'map.cpp' をコンパイルしています)
+  
+C:\dxlib\DxCompileConfig.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'map.cpp' をコンパイルしています)
+  
+C:\dxlib\DxDataTypeWin.h(443,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'map.cpp' をコンパイルしています)
+  
+C:\dxlib\DxDataTypeWin.h(1089,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'map.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(406,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'map.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(803,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'map.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(1328,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'map.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(1842,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'map.cpp' をコンパイルしています)
+  
+C:\dxlib\DxFunctionWin.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'map.cpp' をコンパイルしています)
+  
+C:\dxlib\DxFunctionWin.h(155,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'map.cpp' をコンパイルしています)
+  
+C:\dxlib\DxFunctionWin.h(337,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'map.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(2183,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'map.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(2377,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'map.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(2572,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'map.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(2716,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'map.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(2821,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'map.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(2954,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'map.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3064,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'map.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3242,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'map.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3381,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'map.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3544,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'map.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3735,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'map.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3844,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'map.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3931,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'map.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(4080,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'map.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(4586,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'map.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(4750,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'map.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(4917,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'map.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(5069,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'map.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(5258,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'map.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(5396,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'map.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(5581,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'map.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(38,7): warning C4244: '引数': 'float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'map.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(38,4): warning C4244: '引数': 'float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'map.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(55,9): warning C4244: '引数': 'const float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'map.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(55,5): warning C4244: '引数': 'const float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'map.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(52,6): warning C4244: '引数': 'float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'map.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(52,4): warning C4244: '引数': 'float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'map.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(68,10): warning C4244: '引数': 'const float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'map.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(68,5): warning C4244: '引数': 'const float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'map.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(65,7): warning C4244: '引数': 'float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'map.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(65,4): warning C4244: '引数': 'float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'map.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(114,45): warning C4244: 'return': 'double' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'map.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(115,47): warning C4244: 'return': 'double' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'map.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\map.cpp(76,15): warning C4838: 'int' から 'float' への変換には縮小変換が必要です
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\map.cpp(76,15): warning C4244: '初期化中': 'int' から 'float' への変換です。データが失われる可能性があります。
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\map.cpp(76,31): warning C4838: 'int' から 'float' への変換には縮小変換が必要です
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\map.cpp(76,31): warning C4244: '初期化中': 'int' から 'float' への変換です。データが失われる可能性があります。
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\map.cpp(126,27): warning C4244: '=': 'float' から 'int' への変換です。データが失われる可能性があります。
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\map.cpp(127,27): warning C4244: '=': 'float' から 'int' への変換です。データが失われる可能性があります。
+  net_player.cpp
+C:\dxlib\DxLib.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'net_player.cpp' をコンパイルしています)
+  
+C:\dxlib\DxCompileConfig.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'net_player.cpp' をコンパイルしています)
+  
+C:\dxlib\DxDataType.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'net_player.cpp' をコンパイルしています)
+  
+C:\dxlib\DxCompileConfig.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'net_player.cpp' をコンパイルしています)
+  
+C:\dxlib\DxDataTypeWin.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'net_player.cpp' をコンパイルしています)
+  
+C:\dxlib\DxCompileConfig.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'net_player.cpp' をコンパイルしています)
+  
+C:\dxlib\DxDataTypeWin.h(443,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'net_player.cpp' をコンパイルしています)
+  
+C:\dxlib\DxDataTypeWin.h(1089,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'net_player.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(406,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'net_player.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(803,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'net_player.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(1328,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'net_player.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(1842,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'net_player.cpp' をコンパイルしています)
+  
+C:\dxlib\DxFunctionWin.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'net_player.cpp' をコンパイルしています)
+  
+C:\dxlib\DxFunctionWin.h(155,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'net_player.cpp' をコンパイルしています)
+  
+C:\dxlib\DxFunctionWin.h(337,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'net_player.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(2183,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'net_player.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(2377,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'net_player.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(2572,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'net_player.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(2716,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'net_player.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(2821,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'net_player.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(2954,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'net_player.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3064,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'net_player.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3242,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'net_player.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3381,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'net_player.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3544,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'net_player.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3735,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'net_player.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3844,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'net_player.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3931,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'net_player.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(4080,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'net_player.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(4586,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'net_player.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(4750,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'net_player.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(4917,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'net_player.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(5069,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'net_player.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(5258,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'net_player.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(5396,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'net_player.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(5581,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'net_player.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(38,7): warning C4244: '引数': 'float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'net_player.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(38,4): warning C4244: '引数': 'float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'net_player.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(55,9): warning C4244: '引数': 'const float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'net_player.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(55,5): warning C4244: '引数': 'const float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'net_player.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(52,6): warning C4244: '引数': 'float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'net_player.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(52,4): warning C4244: '引数': 'float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'net_player.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(68,10): warning C4244: '引数': 'const float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'net_player.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(68,5): warning C4244: '引数': 'const float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'net_player.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(65,7): warning C4244: '引数': 'float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'net_player.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(65,4): warning C4244: '引数': 'float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'net_player.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(114,45): warning C4244: 'return': 'double' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'net_player.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(115,47): warning C4244: 'return': 'double' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'net_player.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\net_player.cpp(121,26): warning C4244: '=': 'double' から 'int' への変換です。データが失われる可能性があります。
+  NPCBase.cpp
+C:\dxlib\DxLib.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'NPCBase.cpp' をコンパイルしています)
+  
+C:\dxlib\DxCompileConfig.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'NPCBase.cpp' をコンパイルしています)
+  
+C:\dxlib\DxDataType.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'NPCBase.cpp' をコンパイルしています)
+  
+C:\dxlib\DxCompileConfig.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'NPCBase.cpp' をコンパイルしています)
+  
+C:\dxlib\DxDataTypeWin.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'NPCBase.cpp' をコンパイルしています)
+  
+C:\dxlib\DxCompileConfig.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'NPCBase.cpp' をコンパイルしています)
+  
+C:\dxlib\DxDataTypeWin.h(443,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'NPCBase.cpp' をコンパイルしています)
+  
+C:\dxlib\DxDataTypeWin.h(1089,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'NPCBase.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(406,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'NPCBase.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(803,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'NPCBase.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(1328,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'NPCBase.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(1842,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'NPCBase.cpp' をコンパイルしています)
+  
+C:\dxlib\DxFunctionWin.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'NPCBase.cpp' をコンパイルしています)
+  
+C:\dxlib\DxFunctionWin.h(155,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'NPCBase.cpp' をコンパイルしています)
+  
+C:\dxlib\DxFunctionWin.h(337,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'NPCBase.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(2183,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'NPCBase.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(2377,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'NPCBase.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(2572,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'NPCBase.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(2716,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'NPCBase.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(2821,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'NPCBase.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(2954,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'NPCBase.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3064,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'NPCBase.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3242,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'NPCBase.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3381,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'NPCBase.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3544,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'NPCBase.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3735,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'NPCBase.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3844,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'NPCBase.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3931,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'NPCBase.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(4080,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'NPCBase.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(4586,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'NPCBase.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(4750,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'NPCBase.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(4917,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'NPCBase.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(5069,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'NPCBase.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(5258,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'NPCBase.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(5396,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'NPCBase.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(5581,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'NPCBase.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(38,7): warning C4244: '引数': 'float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'NPCBase.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(38,4): warning C4244: '引数': 'float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'NPCBase.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(55,9): warning C4244: '引数': 'const float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'NPCBase.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(55,5): warning C4244: '引数': 'const float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'NPCBase.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(52,6): warning C4244: '引数': 'float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'NPCBase.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(52,4): warning C4244: '引数': 'float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'NPCBase.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(68,10): warning C4244: '引数': 'const float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'NPCBase.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(68,5): warning C4244: '引数': 'const float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'NPCBase.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(65,7): warning C4244: '引数': 'float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'NPCBase.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(65,4): warning C4244: '引数': 'float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'NPCBase.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(114,45): warning C4244: 'return': 'double' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'NPCBase.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(115,47): warning C4244: 'return': 'double' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'NPCBase.cpp' をコンパイルしています)
+  
+  player.cpp
+C:\dxlib\DxLib.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'player.cpp' をコンパイルしています)
+  
+C:\dxlib\DxCompileConfig.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'player.cpp' をコンパイルしています)
+  
+C:\dxlib\DxDataType.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'player.cpp' をコンパイルしています)
+  
+C:\dxlib\DxCompileConfig.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'player.cpp' をコンパイルしています)
+  
+C:\dxlib\DxDataTypeWin.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'player.cpp' をコンパイルしています)
+  
+C:\dxlib\DxCompileConfig.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'player.cpp' をコンパイルしています)
+  
+C:\dxlib\DxDataTypeWin.h(443,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'player.cpp' をコンパイルしています)
+  
+C:\dxlib\DxDataTypeWin.h(1089,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'player.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(406,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'player.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(803,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'player.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(1328,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'player.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(1842,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'player.cpp' をコンパイルしています)
+  
+C:\dxlib\DxFunctionWin.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'player.cpp' をコンパイルしています)
+  
+C:\dxlib\DxFunctionWin.h(155,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'player.cpp' をコンパイルしています)
+  
+C:\dxlib\DxFunctionWin.h(337,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'player.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(2183,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'player.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(2377,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'player.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(2572,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'player.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(2716,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'player.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(2821,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'player.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(2954,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'player.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3064,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'player.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3242,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'player.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3381,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'player.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3544,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'player.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3735,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'player.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3844,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'player.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3931,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'player.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(4080,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'player.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(4586,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'player.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(4750,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'player.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(4917,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'player.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(5069,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'player.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(5258,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'player.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(5396,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'player.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(5581,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'player.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(38,7): warning C4244: '引数': 'float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'player.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(38,4): warning C4244: '引数': 'float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'player.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(55,9): warning C4244: '引数': 'const float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'player.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(55,5): warning C4244: '引数': 'const float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'player.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(52,6): warning C4244: '引数': 'float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'player.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(52,4): warning C4244: '引数': 'float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'player.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(68,10): warning C4244: '引数': 'const float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'player.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(68,5): warning C4244: '引数': 'const float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'player.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(65,7): warning C4244: '引数': 'float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'player.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(65,4): warning C4244: '引数': 'float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'player.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(114,45): warning C4244: 'return': 'double' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'player.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(115,47): warning C4244: 'return': 'double' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'player.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\player.cpp(95,4): warning C4065: switch 文に 'default' はありますが 'case' ラベルがありません。
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\player.cpp(212,26): warning C4244: '=': 'double' から 'int' への変換です。データが失われる可能性があります。
+  spawnPoint.cpp
+C:\dxlib\DxLib.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'spawnPoint.cpp' をコンパイルしています)
+  
+C:\dxlib\DxCompileConfig.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'spawnPoint.cpp' をコンパイルしています)
+  
+C:\dxlib\DxDataType.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'spawnPoint.cpp' をコンパイルしています)
+  
+C:\dxlib\DxCompileConfig.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'spawnPoint.cpp' をコンパイルしています)
+  
+C:\dxlib\DxDataTypeWin.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'spawnPoint.cpp' をコンパイルしています)
+  
+C:\dxlib\DxCompileConfig.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'spawnPoint.cpp' をコンパイルしています)
+  
+C:\dxlib\DxDataTypeWin.h(443,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'spawnPoint.cpp' をコンパイルしています)
+  
+C:\dxlib\DxDataTypeWin.h(1089,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'spawnPoint.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(406,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'spawnPoint.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(803,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'spawnPoint.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(1328,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'spawnPoint.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(1842,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'spawnPoint.cpp' をコンパイルしています)
+  
+C:\dxlib\DxFunctionWin.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'spawnPoint.cpp' をコンパイルしています)
+  
+C:\dxlib\DxFunctionWin.h(155,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'spawnPoint.cpp' をコンパイルしています)
+  
+C:\dxlib\DxFunctionWin.h(337,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'spawnPoint.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(2183,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'spawnPoint.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(2377,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'spawnPoint.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(2572,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'spawnPoint.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(2716,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'spawnPoint.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(2821,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'spawnPoint.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(2954,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'spawnPoint.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3064,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'spawnPoint.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3242,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'spawnPoint.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3381,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'spawnPoint.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3544,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'spawnPoint.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3735,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'spawnPoint.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3844,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'spawnPoint.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3931,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'spawnPoint.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(4080,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'spawnPoint.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(4586,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'spawnPoint.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(4750,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'spawnPoint.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(4917,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'spawnPoint.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(5069,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'spawnPoint.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(5258,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'spawnPoint.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(5396,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'spawnPoint.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(5581,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'spawnPoint.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(38,7): warning C4244: '引数': 'float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'spawnPoint.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(38,4): warning C4244: '引数': 'float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'spawnPoint.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(55,9): warning C4244: '引数': 'const float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'spawnPoint.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(55,5): warning C4244: '引数': 'const float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'spawnPoint.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(52,6): warning C4244: '引数': 'float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'spawnPoint.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(52,4): warning C4244: '引数': 'float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'spawnPoint.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(68,10): warning C4244: '引数': 'const float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'spawnPoint.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(68,5): warning C4244: '引数': 'const float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'spawnPoint.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(65,7): warning C4244: '引数': 'float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'spawnPoint.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(65,4): warning C4244: '引数': 'float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'spawnPoint.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(114,45): warning C4244: 'return': 'double' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'spawnPoint.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(115,47): warning C4244: 'return': 'double' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'spawnPoint.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\spawnPoint.cpp(29,14): warning C4244: '初期化中': 'double' から 'float' への変換です。データが失われる可能性があります。
+  sword.cpp
+C:\dxlib\DxLib.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'sword.cpp' をコンパイルしています)
+  
+C:\dxlib\DxCompileConfig.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'sword.cpp' をコンパイルしています)
+  
+C:\dxlib\DxDataType.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'sword.cpp' をコンパイルしています)
+  
+C:\dxlib\DxCompileConfig.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'sword.cpp' をコンパイルしています)
+  
+C:\dxlib\DxDataTypeWin.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'sword.cpp' をコンパイルしています)
+  
+C:\dxlib\DxCompileConfig.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'sword.cpp' をコンパイルしています)
+  
+C:\dxlib\DxDataTypeWin.h(443,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'sword.cpp' をコンパイルしています)
+  
+C:\dxlib\DxDataTypeWin.h(1089,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'sword.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(406,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'sword.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(803,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'sword.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(1328,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'sword.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(1842,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'sword.cpp' をコンパイルしています)
+  
+C:\dxlib\DxFunctionWin.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'sword.cpp' をコンパイルしています)
+  
+C:\dxlib\DxFunctionWin.h(155,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'sword.cpp' をコンパイルしています)
+  
+C:\dxlib\DxFunctionWin.h(337,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'sword.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(2183,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'sword.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(2377,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'sword.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(2572,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'sword.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(2716,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'sword.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(2821,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'sword.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(2954,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'sword.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3064,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'sword.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3242,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'sword.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3381,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'sword.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3544,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'sword.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3735,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'sword.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3844,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'sword.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3931,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'sword.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(4080,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'sword.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(4586,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'sword.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(4750,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'sword.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(4917,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'sword.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(5069,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'sword.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(5258,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'sword.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(5396,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'sword.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(5581,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'sword.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(38,7): warning C4244: '引数': 'float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'sword.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(38,4): warning C4244: '引数': 'float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'sword.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(55,9): warning C4244: '引数': 'const float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'sword.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(55,5): warning C4244: '引数': 'const float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'sword.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(52,6): warning C4244: '引数': 'float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'sword.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(52,4): warning C4244: '引数': 'float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'sword.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(68,10): warning C4244: '引数': 'const float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'sword.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(68,5): warning C4244: '引数': 'const float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'sword.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(65,7): warning C4244: '引数': 'float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'sword.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(65,4): warning C4244: '引数': 'float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'sword.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(114,45): warning C4244: 'return': 'double' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'sword.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(115,47): warning C4244: 'return': 'double' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'sword.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\sword.cpp(40,29): warning C4244: '=': 'double' から 'float' への変換です。データが失われる可能性があります。
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\sword.cpp(41,29): warning C4244: '=': 'double' から 'float' への変換です。データが失われる可能性があります。
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\sword.cpp(51,29): warning C4244: '=': 'double' から 'float' への変換です。データが失われる可能性があります。
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\sword.cpp(52,29): warning C4244: '=': 'double' から 'float' への変換です。データが失われる可能性があります。
+  title.cpp
+C:\dxlib\DxLib.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'title.cpp' をコンパイルしています)
+  
+C:\dxlib\DxCompileConfig.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'title.cpp' をコンパイルしています)
+  
+C:\dxlib\DxDataType.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'title.cpp' をコンパイルしています)
+  
+C:\dxlib\DxCompileConfig.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'title.cpp' をコンパイルしています)
+  
+C:\dxlib\DxDataTypeWin.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'title.cpp' をコンパイルしています)
+  
+C:\dxlib\DxCompileConfig.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'title.cpp' をコンパイルしています)
+  
+C:\dxlib\DxDataTypeWin.h(443,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'title.cpp' をコンパイルしています)
+  
+C:\dxlib\DxDataTypeWin.h(1089,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'title.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(406,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'title.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(803,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'title.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(1328,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'title.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(1842,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'title.cpp' をコンパイルしています)
+  
+C:\dxlib\DxFunctionWin.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'title.cpp' をコンパイルしています)
+  
+C:\dxlib\DxFunctionWin.h(155,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'title.cpp' をコンパイルしています)
+  
+C:\dxlib\DxFunctionWin.h(337,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'title.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(2183,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'title.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(2377,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'title.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(2572,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'title.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(2716,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'title.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(2821,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'title.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(2954,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'title.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3064,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'title.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3242,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'title.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3381,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'title.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3544,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'title.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3735,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'title.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3844,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'title.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3931,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'title.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(4080,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'title.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(4586,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'title.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(4750,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'title.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(4917,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'title.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(5069,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'title.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(5258,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'title.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(5396,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'title.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(5581,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'title.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(38,7): warning C4244: '引数': 'float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'title.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(38,4): warning C4244: '引数': 'float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'title.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(55,9): warning C4244: '引数': 'const float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'title.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(55,5): warning C4244: '引数': 'const float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'title.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(52,6): warning C4244: '引数': 'float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'title.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(52,4): warning C4244: '引数': 'float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'title.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(68,10): warning C4244: '引数': 'const float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'title.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(68,5): warning C4244: '引数': 'const float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'title.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(65,7): warning C4244: '引数': 'float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'title.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(65,4): warning C4244: '引数': 'float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'title.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(114,45): warning C4244: 'return': 'double' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'title.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(115,47): warning C4244: 'return': 'double' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'title.cpp' をコンパイルしています)
+  
+  コードを生成中...
+  コンパイル中...
+  TreasureBaseItem.cpp
+C:\dxlib\DxLib.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'TreasureBaseItem.cpp' をコンパイルしています)
+  
+C:\dxlib\DxCompileConfig.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'TreasureBaseItem.cpp' をコンパイルしています)
+  
+C:\dxlib\DxDataType.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'TreasureBaseItem.cpp' をコンパイルしています)
+  
+C:\dxlib\DxCompileConfig.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'TreasureBaseItem.cpp' をコンパイルしています)
+  
+C:\dxlib\DxDataTypeWin.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'TreasureBaseItem.cpp' をコンパイルしています)
+  
+C:\dxlib\DxCompileConfig.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'TreasureBaseItem.cpp' をコンパイルしています)
+  
+C:\dxlib\DxDataTypeWin.h(443,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'TreasureBaseItem.cpp' をコンパイルしています)
+  
+C:\dxlib\DxDataTypeWin.h(1089,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'TreasureBaseItem.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(406,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'TreasureBaseItem.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(803,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'TreasureBaseItem.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(1328,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'TreasureBaseItem.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(1842,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'TreasureBaseItem.cpp' をコンパイルしています)
+  
+C:\dxlib\DxFunctionWin.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'TreasureBaseItem.cpp' をコンパイルしています)
+  
+C:\dxlib\DxFunctionWin.h(155,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'TreasureBaseItem.cpp' をコンパイルしています)
+  
+C:\dxlib\DxFunctionWin.h(337,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'TreasureBaseItem.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(2183,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'TreasureBaseItem.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(2377,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'TreasureBaseItem.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(2572,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'TreasureBaseItem.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(2716,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'TreasureBaseItem.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(2821,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'TreasureBaseItem.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(2954,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'TreasureBaseItem.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3064,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'TreasureBaseItem.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3242,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'TreasureBaseItem.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3381,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'TreasureBaseItem.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3544,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'TreasureBaseItem.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3735,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'TreasureBaseItem.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3844,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'TreasureBaseItem.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3931,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'TreasureBaseItem.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(4080,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'TreasureBaseItem.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(4586,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'TreasureBaseItem.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(4750,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'TreasureBaseItem.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(4917,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'TreasureBaseItem.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(5069,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'TreasureBaseItem.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(5258,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'TreasureBaseItem.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(5396,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'TreasureBaseItem.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(5581,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'TreasureBaseItem.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\ObjBase.h(38,7): warning C4244: '引数': 'float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'TreasureBaseItem.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\ObjBase.h(38,4): warning C4244: '引数': 'float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'TreasureBaseItem.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\ObjBase.h(55,9): warning C4244: '引数': 'const float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'TreasureBaseItem.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\ObjBase.h(55,5): warning C4244: '引数': 'const float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'TreasureBaseItem.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\ObjBase.h(52,6): warning C4244: '引数': 'float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'TreasureBaseItem.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\ObjBase.h(52,4): warning C4244: '引数': 'float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'TreasureBaseItem.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\ObjBase.h(68,10): warning C4244: '引数': 'const float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'TreasureBaseItem.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\ObjBase.h(68,5): warning C4244: '引数': 'const float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'TreasureBaseItem.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\ObjBase.h(65,7): warning C4244: '引数': 'float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'TreasureBaseItem.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\ObjBase.h(65,4): warning C4244: '引数': 'float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'TreasureBaseItem.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\ObjBase.h(114,45): warning C4244: 'return': 'double' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'TreasureBaseItem.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\ObjBase.h(115,47): warning C4244: 'return': 'double' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'TreasureBaseItem.cpp' をコンパイルしています)
+  
+  WeaponBaseItem.cpp
+C:\dxlib\DxLib.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'WeaponBaseItem.cpp' をコンパイルしています)
+  
+C:\dxlib\DxCompileConfig.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'WeaponBaseItem.cpp' をコンパイルしています)
+  
+C:\dxlib\DxDataType.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'WeaponBaseItem.cpp' をコンパイルしています)
+  
+C:\dxlib\DxCompileConfig.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'WeaponBaseItem.cpp' をコンパイルしています)
+  
+C:\dxlib\DxDataTypeWin.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'WeaponBaseItem.cpp' をコンパイルしています)
+  
+C:\dxlib\DxCompileConfig.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'WeaponBaseItem.cpp' をコンパイルしています)
+  
+C:\dxlib\DxDataTypeWin.h(443,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'WeaponBaseItem.cpp' をコンパイルしています)
+  
+C:\dxlib\DxDataTypeWin.h(1089,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'WeaponBaseItem.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(406,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'WeaponBaseItem.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(803,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'WeaponBaseItem.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(1328,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'WeaponBaseItem.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(1842,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'WeaponBaseItem.cpp' をコンパイルしています)
+  
+C:\dxlib\DxFunctionWin.h(1,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'WeaponBaseItem.cpp' をコンパイルしています)
+  
+C:\dxlib\DxFunctionWin.h(155,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'WeaponBaseItem.cpp' をコンパイルしています)
+  
+C:\dxlib\DxFunctionWin.h(337,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'WeaponBaseItem.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(2183,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'WeaponBaseItem.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(2377,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'WeaponBaseItem.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(2572,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'WeaponBaseItem.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(2716,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'WeaponBaseItem.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(2821,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'WeaponBaseItem.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(2954,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'WeaponBaseItem.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3064,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'WeaponBaseItem.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3242,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'WeaponBaseItem.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3381,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'WeaponBaseItem.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3544,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'WeaponBaseItem.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3735,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'WeaponBaseItem.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3844,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'WeaponBaseItem.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(3931,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'WeaponBaseItem.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(4080,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'WeaponBaseItem.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(4586,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'WeaponBaseItem.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(4750,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'WeaponBaseItem.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(4917,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'WeaponBaseItem.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(5069,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'WeaponBaseItem.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(5258,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'WeaponBaseItem.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(5396,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'WeaponBaseItem.cpp' をコンパイルしています)
+  
+C:\dxlib\DxLib.h(5581,1): warning C4819: ファイルは、現在のコード ページ (932) で表示できない文字を含んでいます。データの損失を防ぐために、ファイルを Unicode 形式で保存してください。
+  (ソース ファイル 'WeaponBaseItem.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(38,7): warning C4244: '引数': 'float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'WeaponBaseItem.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(38,4): warning C4244: '引数': 'float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'WeaponBaseItem.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(55,9): warning C4244: '引数': 'const float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'WeaponBaseItem.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(55,5): warning C4244: '引数': 'const float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'WeaponBaseItem.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(52,6): warning C4244: '引数': 'float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'WeaponBaseItem.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(52,4): warning C4244: '引数': 'float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'WeaponBaseItem.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(68,10): warning C4244: '引数': 'const float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'WeaponBaseItem.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(68,5): warning C4244: '引数': 'const float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'WeaponBaseItem.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(65,7): warning C4244: '引数': 'float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'WeaponBaseItem.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(65,4): warning C4244: '引数': 'float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'WeaponBaseItem.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(114,45): warning C4244: 'return': 'double' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'WeaponBaseItem.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\objBase.h(115,47): warning C4244: 'return': 'double' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル 'WeaponBaseItem.cpp' をコンパイルしています)
+  
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\WeaponBaseItem.cpp(69,73): warning C4244: '引数': 'float' から 'int' への変換です。データが失われる可能性があります。
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\WeaponBaseItem.cpp(69,56): warning C4244: '引数': 'float' から 'int' への変換です。データが失われる可能性があります。
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\WeaponBaseItem.cpp(69,39): warning C4244: '引数': 'float' から 'int' への変換です。データが失われる可能性があります。
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\WeaponBaseItem.cpp(69,22): warning C4244: '引数': 'float' から 'int' への変換です。データが失われる可能性があります。
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\WeaponBaseItem.cpp(70,48): warning C4244: '引数': 'float' から 'int' への変換です。データが失われる可能性があります。
+C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\CrystalCastle_Cliant\WeaponBaseItem.cpp(70,31): warning C4244: '引数': 'float' から 'int' への変換です。データが失われる可能性があります。
+  コードを生成中...
   CrystalCastle_Cliant.vcxproj -> C:\Users\GA3\Desktop\ネットワーク\CrystalCastle_Cliant\x64\Debug\CrystalCastle_Cliant.exe
