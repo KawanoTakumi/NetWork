@@ -45,3 +45,9 @@ enum class ObjID {
 	ITEM,
 	SEARCH,
 };
+
+//ネットワークステータス
+enum class NetState {
+	CONNECTED,	//接続中
+	LOST,		//未接続
+};

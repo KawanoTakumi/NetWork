@@ -185,6 +185,7 @@ void CPlayer::Respawn()
 	hp = maxHp;//体力全快
 	pos = startPos;//初期位置
 	lv = lv / 2;//レベル半減
+	if (lv < 1)lv = 1;
 }
 //経験値取得
 void CPlayer::GetEXP(int _exp)

@@ -1,5 +1,7 @@
 #include "server.h"
 #include "net_player.h"
+#include "player.h"
+#include "function.h"
 
 //接続処理
 bool CServer::Accept(int port)
@@ -24,6 +26,17 @@ void CServer::New_Receive(ObjList& add_base, int _netHandle, CMap* _map) {
 		if (PLAYER[i].netHandle == -1) {
 			//接続したネットワークハンドルを保存
 			PLAYER[i].netHandle = _netHandle;
+			//接続状態を接続にする
+			PLAYER[i].playerData.netState = NetState::CONNECTED;
+
+			//接続したプレイヤーへIDを通知
+			CJoinData join;
+			join.PlayerID = i;
+			//プレイヤーIDを設定
+			PLAYER[i].playerData.PlayerID = i;
+			//送信
+			NetWorkSend(_netHandle, (char*)&join, sizeof(CJoinData));
+
 			//新しく接続したプレイヤーオブジェクトを生成
 			add_base.push_back(make_unique<CNet_Player>(&PLAYER[i].playerData, _map));
 			break;
@@ -46,6 +59,65 @@ void CServer::Receive()
 
 			//受信したデータをプレイヤー情報へ反映
 			PLAYER[i].playerData.pos = data.pos;
+		}
+	}
+}
+
+//クライアントの切断チェック
+void CServer::LostPlayer()
+{
+	//切断したネットワークハンドルを取得
+	int	handle = GetLostNetWork();
+
+	if (handle == -1)return;
+
+	//切断したプレイヤーの接続状態を変更
+	for (int i = 1; i < 4; i++) {
+		if (PLAYER[i].netHandle == handle) {
+			//切断状態にする
+			PLAYER[i].playerData.netState = NetState::LOST;
+			break;
+		}
+	}
+}
+
+//切断したプレイヤーのスロット開放処理
+void CServer::ReleasePlayer() {
+	for (int i = 1; i < 4; i++) {
+		if (PLAYER[i].playerData.netState == NetState::LOST)
+		{
+			//通信終了
+			CloseNetWork(PLAYER[i].netHandle);
+
+			//スロットを空き状態にする
+			PLAYER[i].netHandle = -1;
+		}
+	}
+}
+
+//サーバーが管理している情報を全クライアントへ送信
+void CServer::SendAll(const ObjList& base)
+{
+	//送信データ
+	CNetDataAll data{ 0 };
+
+	//サーバーのプレイヤーをプレイヤー情報[0]に登録
+	CPlayer* p = dynamic_cast<CPlayer*>(Get_obj(base, (int)ObjID::PLAYER));
+	if (p) {
+		PLAYER[0].playerData.PlayerID = 0;
+		PLAYER[0].playerData.pos = p->pos;
+	}
+
+	//接続中のプレイヤー情報を送信データにコピー
+	for (int i = 0; i < 4; i++) {
+		data.player[i] = PLAYER[i].playerData;
+	}
+
+	//接続している全プレイヤーへ送信
+	for (int i = 0; i < 4; i++) {
+		//接続中の場合のみ送信
+		if (PLAYER[i].netHandle != -1) {
+			NetWorkSend(PLAYER[i].netHandle, (char*)&data, sizeof(CNetDataAll));
 		}
 	}
 }

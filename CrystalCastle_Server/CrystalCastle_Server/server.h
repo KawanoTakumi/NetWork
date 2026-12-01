@@ -26,4 +26,13 @@ public:
 
 	//接続してきたプレイヤーを登録
 	void New_Receive(ObjList&, int, CMap*);
+
+	//クライアントの切断チェック
+	void LostPlayer();
+
+	//切断したプレイヤーのスロット解放処理
+	void ReleasePlayer();
+
+	//サーバーが管理している情報を全クライアントへ送信
+	void SendAll(const ObjList&);
 };

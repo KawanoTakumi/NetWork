@@ -35,6 +35,7 @@ enum class PlayerState
 //オブジェクトID
 enum class ObjID {
 	PLAYER,
+	NETPLAYER,
 	WEAPON,
 	ENEMY,
 	ENEMY_PROJ,
@@ -43,4 +44,10 @@ enum class ObjID {
 	SPAWN_EFFECT,
 	ITEM,
 	SEARCH,
+};
+
+//ネットワークステータス
+enum class NetState {
+	CONNECTED,	//接続中
+	LOST,		//未接続
 };

@@ -64,6 +64,9 @@ int CGame::UpDate(){
 	//データ受信チェック
 	server.Receive();
 
+	//切断チェック
+	server.LostPlayer();
+
 	//接続処理
 	if (server.Accept(40))
 	{
@@ -101,6 +104,12 @@ int CGame::UpDate(){
 
 	//オブジェクトのソート処理(クイックソート)指定したインデックス間
 	ObjSort_Quick(base, 0, base.size() - 1);
+
+	//切断したプレイヤーのスロット開放
+	server.ReleasePlayer();
+
+	//サーバーが管理している情報を送信
+	server.SendAll(base);
 
 	return 0;
 }

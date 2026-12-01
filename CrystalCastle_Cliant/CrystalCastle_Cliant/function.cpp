@@ -6,6 +6,22 @@ Point CameraToScreen(Point p, Point cp) {
 	p.y = p.y - cp.y;
 	return p;
 }
+
+//ほかのプレイヤーの生存チェック
+CNet_Player* GetNetPlayer(const ObjList& base, int ID) {
+	for (auto& obj : base) {
+		//CNet_Player以外はスキップ
+		if (obj->ID != (int)ObjID::NETPLAYER)continue;
+
+		CNet_Player* p = (CNet_Player*)obj.get();
+		//指定したIDのプレイヤーを見つけた場合
+		if (p->netID == ID)return p;
+	}
+
+	//指定したIDのプレイヤーが存在しない場合
+	return nullptr;
+}
+
 //体力バー(位置,現在HP,最大HP)
 void DrawHpBar(Point p, int hp, int maxhp) {
 	int barWidth = 50;

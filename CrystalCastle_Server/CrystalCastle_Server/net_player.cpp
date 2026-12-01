@@ -35,6 +35,12 @@ CNet_Player::CNet_Player(PlayerData* _data,CMap* _map)
 
 int CNet_Player::Action(const ObjList& base, ObjList& add_base)
 {
+	//接続が切られたら削除
+	if (data->netState == NetState::LOST) {
+		FLAG = false;
+		return 0;
+	}
+
 	//補完して移動(毎フレーム２０％ずつ近づける)
 	pos.x += (data->pos.x - pos.x) * 0.2f;
 	pos.y += (data->pos.y - pos.y) * 0.2f;
@@ -62,6 +68,7 @@ void CNet_Player::Respawn()
 	hp = maxHp;//体力全快
 	pos = startPos;//初期位置
 	lv = lv / 2;//レベル半減
+	if (lv < 1)lv = 1;
 }
 //経験値取得
 void CNet_Player::GetEXP(int _exp)
@@ -105,7 +112,7 @@ void CNet_Player::Draw()
 	//体力ゲージ
 	DrawCustomHpBar(draw_pos, hp, maxHp, 0xeeeeee, 0x04ff08, 50, 5);
 
-	if (!is_view_status)
+	/*if (!is_view_status)
 	{
 		//UIタイル
 		DrawBox(0, 0, 200, 80, GetColor(50, 50, 50), true);
@@ -121,7 +128,7 @@ void CNet_Player::Draw()
 		DrawFormatString(0, 96, GetColor(255, 255, 255), "経験値      : %d/%d", exp, lv * 10);
 		DrawFormatString(0, 112, GetColor(255, 255, 255), "攻撃力      : %d", calc_damage);
 	}
-	DrawFormatString(0, 64, GetColor(255, 255, 90), "レベル      :%d", lv);
+	DrawFormatString(0, 64, GetColor(255, 255, 90), "レベル      :%d", lv);*/
 
 	//プレイヤー
 	sprite.Draw(draw_pos.x, draw_pos.y);

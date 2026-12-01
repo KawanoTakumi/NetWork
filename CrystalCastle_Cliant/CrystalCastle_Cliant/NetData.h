@@ -1,8 +1,47 @@
 #pragma once
 #include "objBase.h"
 
+//IDを通知するデータ
+struct CJoinData {
+	int PlayerID{ -1 };
+};
+
 //通信するプレイヤーデータ
 struct PlayerSendData {
-	//プレイヤーの座標
+	// 位置情報
 	Point pos;
+	// 向き
+	int Dir{ -1 };
+	// 武器種
+	int WeaponID{ -1 };
+	int WeaponNo{ -1 };
+	// HP
+	int HP{ -1 };
+	//攻撃力
+	int attack{ -1 };
+};
+
+//プレイヤーデータ
+struct PlayerData {
+	//プレイヤーのID
+	int PlayerID{ -1 };
+	// 位置情報
+	Point pos{ 0,0 };
+	// 向き
+	int Dir{ -1 };
+	// 武器種
+	int WeaponID{ -1 };
+	int WeaponNo{ -1 };
+	// HP
+	int HP{ -1 };
+	//攻撃力
+	int attack{ -1 };
+	//接続状態
+	NetState netState{ NetState::CONNECTED };
+};
+
+//サーバーから送信するデータ
+struct CNetDataAll {
+	//プレイヤー情報
+	PlayerData player[4];
 };

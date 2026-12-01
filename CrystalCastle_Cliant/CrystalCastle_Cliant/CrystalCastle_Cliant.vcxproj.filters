@@ -161,6 +161,9 @@
     <ClInclude Include="NetData.h">
       <Filter>ヘッダー ファイル</Filter>
     </ClInclude>
+    <ClInclude Include="net_player.h">
+      <Filter>ヘッダー ファイル\オブジェクト\プレイヤー</Filter>
+    </ClInclude>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="main.cpp">
@@ -255,6 +258,9 @@
     </ClCompile>
     <ClCompile Include="client.cpp">
       <Filter>ソース ファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="net_player.cpp">
+      <Filter>ソース ファイル\オブジェクト\プレイヤー</Filter>
     </ClCompile>
   </ItemGroup>
 </Project>

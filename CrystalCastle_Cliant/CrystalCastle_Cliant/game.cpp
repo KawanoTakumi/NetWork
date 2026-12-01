@@ -90,9 +90,26 @@ int CGame::UpDate(){
 	//マップ更新
 	map->Map_Update(base, add_list);
 
+	//データ受信更新
+	client.Receive();
+
 	//更新
 	for (auto& obj : base)	
 		obj->Action(base,add_list);
+
+	//接続プレイヤーのチェック
+	for (int i = 0; i < 4; i++) {
+		//自分のIDはスキップ
+		if (i == client.myPlayerID)continue;
+		//接続中のプレイヤーかチェック
+		if (client.PLAYER[i].PlayerID != -1) {
+			//すでにプレイヤーが生成されているかチェック
+			if (GetNetPlayer(base, i) == nullptr) {
+				//NetPlayerを生成
+				add_list.push_back(make_unique<CNet_Player>(i, &client.PLAYER[i], map.get()));
+			}
+		}
+	}
 
 	//オブジェクト追加処理
 	for (auto& obj : add_list)
