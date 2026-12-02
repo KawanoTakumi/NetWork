@@ -27,7 +27,7 @@ int APIENTRY wWinMain(_In_ HINSTANCE hInstance, _In_opt_ HINSTANCE,
 	if (DxLib_Init() == -1) return -1;
 
 	//windowの名前
-	SetWindowText("dxlib_tmp_7.42");
+	SetWindowText("クライアント側");
 
 	//描画先をバックバッファに設定
 	SetDrawScreen(DX_SCREEN_BACK);
