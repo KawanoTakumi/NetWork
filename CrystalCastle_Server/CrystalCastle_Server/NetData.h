@@ -48,8 +48,28 @@ struct PlayerData {
 	NetState netState{ NetState::CONNECTED };
 };
 
+//敵データ
+struct EnemyData {
+	//位置
+	Point pos{ 0,0 };
+	//敵のID
+	int enemyID{ -1 };
+	//敵のNo
+	int enemyNo{ -1 };
+	//向き
+	int enemyDir{ -1 };
+	//HP
+	int enemyHP{ -1 };
+	//最大HP
+	int enemyMaxHP{-1};
+	//攻撃力
+	int enemyDamage{ -1 };
+};
+
 //サーバーから送信するデータ
 struct CNetDataAll {
 	//プレイヤー情報
 	PlayerData player[4];
+	//敵情報
+	EnemyData enemy[256];
 };

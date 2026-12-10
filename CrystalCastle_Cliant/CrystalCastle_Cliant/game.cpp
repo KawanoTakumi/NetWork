@@ -8,6 +8,9 @@
 #include "player.h"
 #include "TreasureBaseItem.h"
 #include "WeaponBaseItem.h"
+#include "EnemyBase.h"
+
+#include <set>
 
 IPDATA IP_set();//ip入力用の関数
 IPDATA ip;//接続先のipアドレス
@@ -55,7 +58,7 @@ CGame::CGame(CManager* p) :CScene(p){
 	}
 	
 	//特殊ブロック生成
-	map->Map_Create(base);//特殊マップオブジェクト（リスポーン位置）
+	//map->Map_Create(base);//特殊マップオブジェクト（リスポーン位置）
 
 	//接続先のipアドレス設定
 	ip = IP_set();
@@ -71,6 +74,7 @@ CGame::CGame(CManager* p) :CScene(p){
 		drawText(0, 0, 0xffffff, "接続中・・・%d", time, 30);
 		ScreenFlip();
 	}
+
 }
 
 //更新処理
@@ -105,6 +109,40 @@ int CGame::UpDate(){
 				//NetPlayerを生成
 				add_list.push_back(make_unique<CNet_Player>(i, &client.PLAYER[i], map.get()));
 			}
+		}
+	}
+
+	//敵の生成チェック
+	std::set<int> aliveEnemy;
+
+	for (int i = 0; i < 256; i++) {
+
+		if (client.ENEMY[i].enemyID == -1)continue;
+		
+		aliveEnemy.insert(client.ENEMY[i].enemyID);
+
+		//該当するIDの敵を検索
+		EnemyBase* enemy = FindEnemy(client.ENEMY[i].enemyID);
+
+
+		if (!enemy)
+		{
+			//該当オブジェクト無し
+			//敵の生成
+			add_list.push_back(make_unique<EnemyBase>(client.ENEMY[i].pos,
+				map.get(),
+				client.ENEMY[i].enemyID,
+				client.ENEMY[i].enemyNo));
+		}
+		else
+		{
+			//該当オブジェクトあり
+			//データ更新
+			enemy->pos = client.ENEMY[i].pos;
+			enemy->hp = client.ENEMY[i].enemyHP;
+			enemy->maxHp = client.ENEMY[i].enemyMaxHP;
+			enemy->No = client.ENEMY[i].enemyNo;
+			enemy->ID = client.ENEMY[i].enemyID;
 		}
 	}
 
@@ -152,11 +190,30 @@ void CGame::Draw()
 
 	//デバッグ用
 	DrawFormatString(240, 0, GetColor(255, 255, 255), "Boss_Count = %d", G_BOSS_COUNT);
+	DrawFormatString(0,240,0xffffff,"id = %d",view_enemy_id);
 }
 
 CGame::~CGame()
 {
 
+}
+
+EnemyBase* CGame::FindEnemy(int id)
+{
+	for (auto& obj : base) 
+	{
+		EnemyBase* enemy = dynamic_cast<EnemyBase*>(obj.get());
+
+		if(enemy)
+		{
+			view_enemy_id = enemy->enemyID;
+
+			//同じIDがある場合
+			if (enemy->enemyID == id)
+				return dynamic_cast<EnemyBase*>(obj.get());
+		}
+	}
+	return nullptr;
 }
 
 //c++17 Releaseでerase_ifでエラーが出る場合こちらを利用するかコンパイルバージョンを変更

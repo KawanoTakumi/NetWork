@@ -9,6 +9,9 @@ public:
 
 	//接続中のプレイヤー情報
 	PlayerData PLAYER[4];
+	
+	//敵のプレイヤー情報
+	EnemyData ENEMY[256];
 
 	//ネットワークハンドル
 	int netHandle{ -1 };

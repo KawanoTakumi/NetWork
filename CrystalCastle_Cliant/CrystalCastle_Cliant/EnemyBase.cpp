@@ -5,7 +5,7 @@
 #include "healitem.h"
 #include "EnemyProjectile.h"
 
-EnemyBase::EnemyBase(Point p, CMap* _map,CSpawnPoint* _sp,int _No)
+EnemyBase::EnemyBase(Point p, CMap* _map,int _ID,int _No)
 {
 	sprite.img = Resource::enemy5Img;
 	No = _No;
@@ -15,10 +15,9 @@ EnemyBase::EnemyBase(Point p, CMap* _map,CSpawnPoint* _sp,int _No)
 	sprite.width = ImgWidth = 32;
 	sprite.height = ImgHeight = 32;
 
-	HP(No*3 + 3);//HP初期化
-
-	//スポーン位置保存
-	spawn = _sp;
+	HP(maxHp);//HP初期化
+	//敵IDを設定
+	enemyID = _ID;
 	//マップ情報
 	map = _map;
 	//位置情報
@@ -101,7 +100,6 @@ int EnemyBase::Action(const ObjList& base, ObjList& add_base)
 	}
 	HomingPlayer();
 
-
 	//無敵時間
 	if (damageCoolTime > 0)damageCoolTime--;
 	//ノックバック処理
@@ -139,13 +137,6 @@ int EnemyBase::Action(const ObjList& base, ObjList& add_base)
 
 	//HPがなくなった場合、オブジェクト解除
 	if (hp <= 0) {
-		
-		if(spawn != nullptr)
-		spawn->enemyAlive = false;
-
-		//アイテムを生成
-		add_base.push_back(make_unique<CItemExp>(pos,map,1+1*No));
-		add_base.push_back(make_unique<CItemHeal>(pos, map));
 
 		FLAG = false;
 	}
@@ -156,7 +147,7 @@ void EnemyBase::Draw()
 {
 	//描画位置を計算
 	Point draw_pos = CameraToScreen(pos, map->camera);
-
+	DrawFormatString(draw_pos.x, draw_pos.y, 0xffffff, "ID = %d", enemyID);
 	//体力ゲージ
 	DrawCustomHpBar(draw_pos, hp, maxHp,0xeeeeee,0x04ff08,50,5);
 

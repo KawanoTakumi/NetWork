@@ -2,6 +2,7 @@
 #include "net_player.h"
 #include "player.h"
 #include "function.h"
+#include "EnemyBase.h"
 
 //接続処理
 bool CServer::Accept(int port)
@@ -127,6 +128,8 @@ void CServer::SendAll(const ObjList& base)
 		data.player[i] = PLAYER[i].playerData;
 	}
 
+	SetEnemyData(base, data);
+
 	//接続している全プレイヤーへ送信
 	for (int i = 0; i < 4; i++) {
 		//接続中の場合のみ送信
@@ -134,4 +137,43 @@ void CServer::SendAll(const ObjList& base)
 			NetWorkSend(PLAYER[i].netHandle, (char*)&data, sizeof(CNetDataAll));
 		}
 	}
+}
+
+//敵情報収集
+void CServer::SetEnemyData(const ObjList& base, CNetDataAll& data)
+{
+	int no = 0;
+
+	for (auto& obj : base)
+	{
+		EnemyBase* enemy = dynamic_cast<EnemyBase*>(obj.get());
+		if (!enemy) continue;
+		if (enemy->ID == (int)ObjID::ENEMY) {
+			//管理用IDがまだ無ければ発行
+			if (enemy->enemyID == -1) {
+				enemy->enemyID = GetNextEnemyID();
+				//発行した敵を使用中として登録
+				aliveEnemy.insert(enemy->enemyID);
+			}
+			data.enemy[no].enemyID = enemy->enemyID;
+			data.enemy[no].pos = enemy->pos;
+			data.enemy[no].enemyHP = enemy->hp;
+			data.enemy[no].enemyMaxHP = enemy->maxHp;
+			data.enemy[no].enemyNo = enemy->No;
+			no++;
+		}
+	}
+}
+
+int CServer::GetNextEnemyID()
+{
+	//管理用敵のIDを発行
+	for (int i = 0; i < 256; i++)
+	{
+		//使用中でなければIDを発行
+		if (aliveEnemy.find(i) == aliveEnemy.end()) {
+			return i;
+		}
+	}
+	return -1;
 }

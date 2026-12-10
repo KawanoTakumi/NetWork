@@ -8,6 +8,7 @@
 #include "map.h"
 
 #include "client.h"
+#include "EnemyBase.h"
 
 
 class CGame :public CScene
@@ -45,4 +46,7 @@ public:
 		for (auto& x : obj)
 			base.push_back(move(x));
 	}
+
+	EnemyBase* FindEnemy(int id);
+	int view_enemy_id{ -1 };
 };

@@ -83,5 +83,11 @@ void CClient::Receive()
 		for (int i = 0; i < 4; i++) {
 			PLAYER[i] = data.player[i];
 		}
+
+		//“Gî•ñXV
+		for (int i = 0; i < 256; i++)
+		{
+			ENEMY[i] = data.enemy[i];
+		}
 	}
 }

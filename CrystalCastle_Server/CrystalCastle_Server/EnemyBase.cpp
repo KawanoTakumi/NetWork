@@ -140,13 +140,16 @@ int EnemyBase::Action(const ObjList& base, ObjList& add_base)
 	//HPがなくなった場合、オブジェクト解除
 	if (hp <= 0) {
 		
-		if(spawn != nullptr)
-		spawn->enemyAlive = false;
+
+		//管理者IDを-1にする
+		enemyID = -1;
 
 		//アイテムを生成
 		add_base.push_back(make_unique<CItemExp>(pos,map,1+1*No));
 		add_base.push_back(make_unique<CItemHeal>(pos, map));
 
+		if (spawn != nullptr)
+			spawn->enemyAlive = false;
 		FLAG = false;
 	}
 	return 0;

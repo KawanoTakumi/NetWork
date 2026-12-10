@@ -1,6 +1,6 @@
 #pragma once
 #include "NetData.h"
-
+#include <set>
 //接続中のプレイヤーの情報
 class CPlayerInfo
 {
@@ -35,4 +35,13 @@ public:
 
 	//サーバーが管理している情報を全クライアントへ送信
 	void SendAll(const ObjList&);
+
+	//敵情報収集
+	void SetEnemyData(const ObjList&, CNetDataAll&);
+
+	//現在使用中のの敵ID
+	std::set<int> aliveEnemy;
+
+	//管理用敵IDの発行
+	int GetNextEnemyID();
 };

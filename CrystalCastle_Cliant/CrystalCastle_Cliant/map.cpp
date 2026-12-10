@@ -74,11 +74,7 @@ void CMap::Map_Create(ObjList& base) {
 		for (int x = 0; x < MAP_CHIP_X; x++) {
 
 			Point p{ x * CHIP_SIZE_X,y * CHIP_SIZE_Y };
-			//“GoŒ»ƒ|ƒCƒ“ƒg
-			if (map[y][x] == 126)
-			{
-				base.push_back(make_unique<CSpawnPoint>(p,0,0,this));//“G
-			}
+
 		}
 	}
 

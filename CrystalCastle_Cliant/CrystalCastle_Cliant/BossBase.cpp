@@ -131,12 +131,7 @@ int BossBase::Action(const ObjList& base, ObjList& add_base)
 	//HPがなくなった場合、オブジェクト解除
 	if (hp <= 0) {
 
-		//ボスの場合ここで倒された時点でスポーンポイントを削除する
-		if (spawn != nullptr)
-		{
-			spawn->enemyAlive = false;
-			spawn->Destroy();
-		}
+
 
 		//アイテムを生成
 		add_base.push_back(make_unique<CItemExp>(pos, map, 20 + 3 * No));

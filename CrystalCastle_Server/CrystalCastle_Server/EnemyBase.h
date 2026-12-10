@@ -5,6 +5,7 @@
 
 class CSpawnPoint;
 
+
 class EnemyBase : public NPCBase
 {
 public:
@@ -20,8 +21,8 @@ public:
 
 	CSpawnPoint* spawn{ nullptr };
 	CDamageObj* target{ nullptr };//追尾するターゲット
-	bool create_search_obj{false};//探索用のオブジェクトを生成したか
+	bool create_search_obj{ false };//探索用のオブジェクトを生成したか
 	float move_speed{ 1.3f };
-	int No{0};
-
+	int No{ 0 };
+	int enemyID{ -1 };
 };

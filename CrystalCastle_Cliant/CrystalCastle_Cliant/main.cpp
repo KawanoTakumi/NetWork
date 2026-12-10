@@ -37,7 +37,7 @@ int APIENTRY wWinMain(_In_ HINSTANCE hInstance, _In_opt_ HINSTANCE,
 	SetUseZBuffer3D(true);//zバッファ有効
 	SetWriteZBuffer3D(true);//zバッファへの書き込みを有効にする
 
-	Resource::Load;
+	Resource::Load();
 
 	//シーン管理クラス
 	//CManager* manager = new CManager();
@@ -81,7 +81,7 @@ int APIENTRY wWinMain(_In_ HINSTANCE hInstance, _In_opt_ HINSTANCE,
 		}
 	}
 
-	Resource::Release;
+	Resource::Release();
 
 	//シーンの削除
 	//delete manager;
