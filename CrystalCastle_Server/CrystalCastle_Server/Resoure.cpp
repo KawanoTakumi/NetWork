@@ -18,6 +18,9 @@ int Resource::enemy_projectile_Img;
 int Resource::treasure_Img;
 int Resource::map_cave_Img;
 
+int Resource::bgm;
+int Resource::attack_sword;
+
 
 //画像読み込み
 void Resource::Load()
@@ -37,6 +40,9 @@ void Resource::Load()
 
 	treasure_Img     = LoadGraph("image\\TreasureItem.png");//お宝画像
 	map_cave_Img     = LoadGraph("image\\Tile_Caves_mod.png");//マップチップ
+
+	//bgm = LoadSoundMem("");
+	attack_sword = LoadSoundMem("SE\\attack_sowrd.mp3");
 }
 //画像削除
 void Resource::Release() {
@@ -51,4 +57,5 @@ void Resource::Release() {
 	DeleteGraph(enemy_projectile_Img);
 	DeleteGraph(treasure_Img);
 	DeleteGraph(map_cave_Img);
+	DeleteSoundMem(bgm);
 }

@@ -16,9 +16,6 @@ int timer{ 0 };
 
 //コンストラクタ
 CGame::CGame(CManager* p) :CScene(p){
-	//画像読み込み
-	Resource::Load();
-
 	map = make_unique<CMap>();
 
 	//プレイヤー
@@ -159,7 +156,7 @@ void CGame::Draw()
 
 CGame::~CGame()
 {
-	Resource::Release();
+
 }
 
 //c++17 Releaseでerase_ifでエラーが出る場合こちらを利用するかコンパイルバージョンを変更
