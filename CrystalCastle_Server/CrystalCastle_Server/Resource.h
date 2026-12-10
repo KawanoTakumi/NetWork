@@ -26,6 +26,16 @@ public:
 	static int itemImg;
 	static int treasure_Img;
 
+	//サウンド
+	static int bgm;
+
+	static int connect_player;
+
+	static int get_treasure;
+	static int change_weapon;
+
+	static int attack_sword;
+	static int attack_special;
 
 	//リソースの読み込み
 	static void Load();
