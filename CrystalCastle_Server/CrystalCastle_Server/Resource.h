@@ -26,15 +26,21 @@ public:
 	static int itemImg;
 	static int treasure_Img;
 
-	//サウンド
+	//BGM
 	static int bgm;
 
+	//プレイヤー効果音
 	static int connect_player;
+	static int leave_player;
+	static int work_dirt;
 
+	//獲得系効果音
 	static int get_treasure;
 	static int change_weapon;
 
+	//攻撃系効果音
 	static int attack_sword;
+	static int magic_fire;
 	static int attack_special;
 
 	//リソースの読み込み

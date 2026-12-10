@@ -26,6 +26,22 @@ public:
 	static int itemImg;
 	static int treasure_Img;
 
+	//BGM
+	static int bgm;
+
+	//ƒvƒŒƒCƒ„[Œø‰Ê‰¹
+	static int connect_player;
+	static int leave_player;
+	static int work_dirt;
+
+	//Šl“¾ŒnŒø‰Ê‰¹
+	static int get_treasure;
+	static int change_weapon;
+
+	//UŒ‚ŒnŒø‰Ê‰¹
+	static int attack_sword;
+	static int magic_fire;
+	static int attack_special;
 
 	//ƒŠƒ\[ƒX‚Ì“Ç‚İ‚İ
 	static void Load();
