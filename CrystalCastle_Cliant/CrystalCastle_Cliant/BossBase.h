@@ -2,15 +2,19 @@
 #include "NPCBase.h"
 #include "SearchPlayer.h"
 
-class CSpawnPoint;
+class CBossData
+{
+public:
+	int bossID{-1};
+};
 
-class BossBase : public NPCBase
+class BossBase : public NPCBase ,public CBossData
 {
 public:
 	//Œü‚«
 	enum DIR { DOWN, LEFT, RIGHT, UP };
 
-	BossBase(Point, CMap*, CSpawnPoint*, int);
+	BossBase(Point, CMap*,int, int,int);
 	int Action(const ObjList&, ObjList&);
 	void Draw();
 

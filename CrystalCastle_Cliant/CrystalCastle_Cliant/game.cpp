@@ -9,6 +9,7 @@
 #include "TreasureBaseItem.h"
 #include "WeaponBaseItem.h"
 #include "EnemyBase.h"
+#include "BossBase.h"
 
 #include <set>
 
@@ -124,7 +125,6 @@ int CGame::UpDate(){
 		//該当するIDの敵を検索
 		EnemyBase* enemy = FindEnemy(client.ENEMY[i].enemyID);
 
-
 		if (!enemy)
 		{
 			//該当オブジェクト無し
@@ -132,7 +132,8 @@ int CGame::UpDate(){
 			add_list.push_back(make_unique<EnemyBase>(client.ENEMY[i].pos,
 				map.get(),
 				client.ENEMY[i].enemyID,
-				client.ENEMY[i].enemyNo));
+				client.ENEMY[i].enemyNo,
+				client.ENEMY[i].enemyHP));
 		}
 		else
 		{
@@ -143,6 +144,40 @@ int CGame::UpDate(){
 			enemy->maxHp = client.ENEMY[i].enemyMaxHP;
 			enemy->No = client.ENEMY[i].enemyNo;
 			enemy->ID = client.ENEMY[i].enemyID;
+		}
+	}
+
+	//ボスの生成チェック
+	std::set<int> aliveBoss;
+
+	for (int i = 0; i < 4; i++)
+	{
+		if (client.BOSS[i].bossID == -1)continue;
+
+		aliveBoss.insert(client.BOSS[i].bossID);
+
+		//該当するIDのボスを取得
+		BossBase* boss = FindBoss(client.ENEMY[i].enemyID);
+
+		if (!boss)
+		{
+			//該当オブジェクト無し
+			//ボスの生成
+			add_list.push_back(make_unique<BossBase>(client.BOSS[i].pos,
+				map.get(),
+				client.BOSS[i].bossID,
+				client.BOSS[i].bossNo,
+				client.BOSS[i].bossHP));
+		}
+		else
+		{
+			//該当オブジェクトあり
+			//データを入れなおす
+			boss->pos = client.BOSS[i].pos;
+			boss->hp = client.BOSS[i].bossHP;
+			boss->No = client.BOSS[i].bossNo;
+			boss->ID = client.BOSS[i].bossID;
+			boss->Dir = client.BOSS[i].bossDir;
 		}
 	}
 
@@ -200,10 +235,10 @@ CGame::~CGame()
 
 EnemyBase* CGame::FindEnemy(int id)
 {
+	view_enemy_id = id;
 	for (auto& obj : base) 
 	{
 		EnemyBase* enemy = dynamic_cast<EnemyBase*>(obj.get());
-
 		if(enemy)
 		{
 			view_enemy_id = enemy->enemyID;
@@ -211,6 +246,20 @@ EnemyBase* CGame::FindEnemy(int id)
 			//同じIDがある場合
 			if (enemy->enemyID == id)
 				return dynamic_cast<EnemyBase*>(obj.get());
+		}
+	}
+	return nullptr;
+}
+
+BossBase* CGame::FindBoss(int id)
+{
+	for (auto& obj : base)
+	{
+		BossBase* boss = dynamic_cast<BossBase*>(obj.get());
+		if (boss)
+		{
+			if (boss->ID == id)
+				return dynamic_cast<BossBase*>(obj.get());
 		}
 	}
 	return nullptr;

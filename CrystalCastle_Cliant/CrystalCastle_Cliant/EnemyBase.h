@@ -14,6 +14,7 @@ public:
 	//Œü‚«
 	enum DIR { DOWN, LEFT, RIGHT, UP };
 
+	EnemyBase(Point, CMap*, int, int, int);
 	EnemyBase(Point, CMap*,int,int);
 	int Action(const ObjList&, ObjList&);
 	void Draw();

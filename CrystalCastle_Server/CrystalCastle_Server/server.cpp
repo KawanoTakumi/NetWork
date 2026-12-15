@@ -3,6 +3,7 @@
 #include "player.h"
 #include "function.h"
 #include "EnemyBase.h"
+#include "BossBase.h"
 
 //接続処理
 bool CServer::Accept(int port)
@@ -165,6 +166,31 @@ void CServer::SetEnemyData(const ObjList& base, CNetDataAll& data)
 	}
 }
 
+void CServer::SetBossData(const ObjList& base, CNetDataAll& data)
+{
+	int no = 0;
+
+	for (auto& obj : base)
+	{
+		BossBase* boss = dynamic_cast<BossBase*>(obj.get());
+		if (!boss) continue;
+		if (boss->ID == (int)ObjID::ENEMY) {
+			//管理用IDがまだ無ければ発行
+			if (boss->bossID == -1) {
+				boss->bossID = GetNextBossID();
+				//発行した敵を使用中として登録
+				aliveBoss.insert(boss->bossID);
+			}
+			data.boss[no].bossID = boss->bossID;
+			data.boss[no].pos = boss->pos;
+			data.boss[no].bossHP = boss->hp;
+			data.boss[no].bossDir = boss->Dir;
+			data.boss[no].bossNo = boss->No;
+			no++;
+		}
+	}
+}
+
 int CServer::GetNextEnemyID()
 {
 	//管理用敵のIDを発行
@@ -172,6 +198,19 @@ int CServer::GetNextEnemyID()
 	{
 		//使用中でなければIDを発行
 		if (aliveEnemy.find(i) == aliveEnemy.end()) {
+			return i;
+		}
+	}
+	return -1;
+}
+
+int CServer::GetNextBossID()
+{
+	//管理用ボスIDを発行
+	for (int i = 0; i < 4; i++)
+	{
+		//使用中でなければIDを発行
+		if (aliveBoss.find(i) == aliveBoss.end()) {
 			return i;
 		}
 	}

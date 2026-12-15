@@ -17,4 +17,5 @@ public:
 	CSpawnPoint* spawn{ nullptr };
 	float move_speed{ 1.3f };
 	int No{ 0 };
+	int bossID{ -1 };
 };

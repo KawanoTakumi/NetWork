@@ -66,10 +66,29 @@ struct EnemyData {
 	int enemyDamage{ -1 };
 };
 
+//ボスデータ
+struct BossData
+{
+	//位置
+	Point pos{ 0,0 };
+	//ボスのID
+	int bossID{ -1 };
+	//ボスのNo
+	int bossNo{ -1 };
+	//向き
+	int bossDir{ -1 };
+	//HP
+	int bossHP{ -1 };
+
+};
+
+
 //サーバーから送信するデータ
 struct CNetDataAll {
 	//プレイヤー情報
 	PlayerData player[4];
 	//敵情報
 	EnemyData enemy[256];
+	//ボス情報
+	BossData boss[4];
 };

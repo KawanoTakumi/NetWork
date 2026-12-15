@@ -39,9 +39,17 @@ public:
 	//敵情報収集
 	void SetEnemyData(const ObjList&, CNetDataAll&);
 
+	//ボス情報収集
+	void SetBossData(const ObjList&, CNetDataAll&);
+
 	//現在使用中のの敵ID
 	std::set<int> aliveEnemy;
+	//現在使用中のボスID
+	std::set<int>aliveBoss;
 
 	//管理用敵IDの発行
 	int GetNextEnemyID();
+
+	//管理用ボスID発行
+	int GetNextBossID();
 };

@@ -89,5 +89,11 @@ void CClient::Receive()
 		{
 			ENEMY[i] = data.enemy[i];
 		}
+
+		//ボス情報更新
+		for (int i = 0; i < 4; i++)
+		{
+			BOSS[i] = data.boss[i];
+		}
 	}
 }

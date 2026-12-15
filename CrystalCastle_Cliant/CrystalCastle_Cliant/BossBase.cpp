@@ -5,20 +5,19 @@
 #include "healitem.h"
 #include "EnemyProjectile.h"
 
-BossBase::BossBase(Point p, CMap* _map, CSpawnPoint* _sp, int _No)
+BossBase::BossBase(Point p, CMap* _map, int _ID, int _No,int _HP)
 {
 	sprite.img = Resource::Boss_Img;
 	No = _No;
+	bossID = _ID;
 	sprite.cutX = No * 64;
 	sprite.cutY = 0;
 
 	sprite.width = ImgWidth = 64;
 	sprite.height = ImgHeight = 64;
 
-	HP(100+Range_Random_Number(1,20));//HP初期化
+	HP(_HP);//HP初期化
 
-	//スポーン位置保存
-	spawn = _sp;
 	//マップ情報
 	map = _map;
 	//位置情報
