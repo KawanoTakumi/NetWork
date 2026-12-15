@@ -26,9 +26,9 @@ CNet_Player::CNet_Player(int _id,PlayerData* _data, CMap* _map)
 
 	data = _data;
 
-	pri = 1;
-
 	ID = (int)ObjID::NETPLAYER;
+	pri = ID;
+
 
 	hp = maxHp = 10;
 	base_damage = 1;//Šî‘bUŒ‚—Í‚ğ1‚Éİ’è

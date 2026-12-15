@@ -24,7 +24,7 @@ BossBase::BossBase(Point p, CMap* _map, int _ID, int _No,int _HP)
 	pos = p;
 
 	ID = (int)ObjID::ENEMY;
-	pri = 3;
+	pri = ID;
 	//最初の移動方向を設定
 	switch (Range_Random_Number(0, 3))
 	{
@@ -86,8 +86,6 @@ int BossBase::Action(const ObjList& base, ObjList& add_base)
 	}
 	HomingPlayer();
 
-
-
 	//無敵時間
 	if (damageCoolTime > 0)damageCoolTime--;
 	//ノックバック処理
@@ -114,13 +112,10 @@ int BossBase::Action(const ObjList& base, ObjList& add_base)
 		}
 		else
 			shoot_count = 0;
+
 		shoot_timer = MAX_SHOOT_TIMER*3;
 		shoot_count++;
 	}
-
-
-
-
 
 	//無敵時間
 	if (damageCoolTime > 0)damageCoolTime--;
@@ -129,13 +124,6 @@ int BossBase::Action(const ObjList& base, ObjList& add_base)
 
 	//HPがなくなった場合、オブジェクト解除
 	if (hp <= 0) {
-
-
-
-		//アイテムを生成
-		add_base.push_back(make_unique<CItemExp>(pos, map, 20 + 3 * No));
-		add_base.push_back(make_unique<CItemHeal>(pos, map));
-
 		FLAG = false;
 	}
 	return 0;

@@ -13,7 +13,7 @@
 void CollisionUpDate(ObjList& base) {
 	for (int i = 0; i < base.size(); i++) {
 		BaseVector* a = base[i].get();
-		for(int j = i + 1; j < base.size(); j++) 
+		for (int j = i + 1; j < base.size(); j++)
 		{
 			BaseVector* b = base[j].get();
 			//ID順を統一
@@ -21,12 +21,12 @@ void CollisionUpDate(ObjList& base) {
 			if (a->ID > b->ID) swap(a, b);
 
 			//プレイヤーと敵の索敵範囲
-			if (a->ID == (int)ObjID::PLAYER && b->ID == (int)ObjID::SEARCH){
-				Player_Search_Collision(a,b);
+			if (a->ID == (int)ObjID::PLAYER && b->ID == (int)ObjID::SEARCH) {
+				Player_Search_Collision(a, b);
 			}
 
 			//プレイヤーと敵の当たり判定
-			if (a->ID == (int)ObjID::PLAYER && b->ID == (int)ObjID::ENEMY){
+			if (a->ID == (int)ObjID::PLAYER && b->ID == (int)ObjID::ENEMY) {
 				Player_Enemy_Collision(a, b);
 			}
 
@@ -62,10 +62,12 @@ void CollisionUpDate(ObjList& base) {
 void Player_Search_Collision(BaseVector* a, BaseVector* b)
 {
 	CSearchPlayer* search_p = dynamic_cast<CSearchPlayer*>(b);
+	if (!search_p)return;
 	int length = search_p->search_length;
-	if(HitCheck_Box_Circle(a,b,length))
+	if (HitCheck_Box_Circle(a, b, length))
 	{
 		CDamageObj* target = dynamic_cast<CDamageObj*>(a);
+		if (!target)return;
 		//当たった場合
 		search_p->target = target;
 		search_p->InPlayer();
@@ -79,7 +81,7 @@ void Player_Enemy_Collision(BaseVector* a, BaseVector* b)
 		//当たった場合
 
 		CDamageObj* player = dynamic_cast<CDamageObj*>(a);
-		
+		if (!player)return;
 		Vector v{
 			a->pos.x - b->pos.x,
 			a->pos.y - b->pos.y
@@ -96,6 +98,7 @@ void Player_EnemyProj_Collision(BaseVector* a, BaseVector* b)
 	if (HitCheck_Box_Circle(a, b, 32))
 	{
 		CDamageObj* player = dynamic_cast<CDamageObj*>(a);
+		if (!player)return;
 		Vector v{
 			a->pos.x - b->pos.x,
 			a->pos.y - b->pos.y
@@ -110,10 +113,11 @@ void Player_EnemyProj_Collision(BaseVector* a, BaseVector* b)
 //プレイヤーとアイテム
 void Player_Item_Collision(BaseVector* a, BaseVector* b)
 {
-	if (HitCheck_Box2(a, b)) 
+	if (HitCheck_Box2(a, b))
 	{
 		//アイテムオブジェクトにキャスト
 		CItem* item = dynamic_cast<CItem*>(b);
+		if (!item)return;
 		//アイテムゲット処理
 		item->GetItem(a);
 	}
@@ -127,6 +131,7 @@ void Enemy_Weapon_Collison(BaseVector* a, BaseVector* b)
 
 	//武器かどうかを調べる
 	CWeaponBase* w = dynamic_cast<CWeaponBase*>(a);
+	if (!w)return;
 	//武器だった場合武器のIDを取得
 	int WeaponID = w->GetWeaponID();
 
@@ -136,6 +141,7 @@ void Enemy_Weapon_Collison(BaseVector* a, BaseVector* b)
 	case 0://剣
 	{
 		CSword* s = dynamic_cast<CSword*>(a);
+		if (!s)return;
 		Point swordStart{ s->pos.x,s->pos.y };
 
 		Point swordEnd
@@ -153,7 +159,7 @@ void Enemy_Weapon_Collison(BaseVector* a, BaseVector* b)
 		if (dist <= enemyRad)
 		{
 			CDamageObj* enemy = dynamic_cast<CDamageObj*>(b);
-
+			if (!enemy)return;
 			Vector v
 			{
 				enemy->pos.x - s->pos.x,
@@ -167,13 +173,13 @@ void Enemy_Weapon_Collison(BaseVector* a, BaseVector* b)
 	case 1://弓
 	{
 		CBow* bow = dynamic_cast<CBow*>(a);
-
+		if (!bow)return;
 		//弓と敵のあたり判定
-		if (HitCheck_Box2(bow,b))
+		if (HitCheck_Box2(bow, b))
 		{
 			//敵を取得
 			CDamageObj* enemy = dynamic_cast<CDamageObj*>(b);
-
+			if (!enemy)return;
 			//ノックバックの方向を計算
 			Vector v
 			{
@@ -181,19 +187,20 @@ void Enemy_Weapon_Collison(BaseVector* a, BaseVector* b)
 				enemy->pos.y - bow->pos.y
 			};
 			v = Vector_SetLength(v, 10);//剣よりノックバックしない
-			enemy->Damage(bow->calc_damage,v);
+			enemy->Damage(bow->calc_damage, v);
 			bow->FLAG = false;
 		}
 	}break;
 	case 2://杖
 	{
 		CMagic* magic = dynamic_cast<CMagic*>(a);
+		if (!magic)return;
 		//弓と敵のあたり判定
-		if (HitCheck_Box2(magic,b))
+		if (HitCheck_Box2(magic, b))
 		{
 			//敵を取得
 			CDamageObj* enemy = dynamic_cast<CDamageObj*>(b);
-
+			if (!enemy)return;
 			//ノックバックの方向を計算
 			Vector v
 			{
@@ -202,7 +209,7 @@ void Enemy_Weapon_Collison(BaseVector* a, BaseVector* b)
 			};
 			v = Vector_SetLength(v, 5);//弓よりノックバックしない
 			enemy->Damage(magic->calc_damage, v);
-			
+
 		}
 
 
@@ -219,7 +226,9 @@ void Enemy_Enemy_Collison(BaseVector* a, BaseVector* b)
 	if (HitCheck_Box2(a, b))
 	{
 		CDamageObj* enemy_a = dynamic_cast<CDamageObj*>(a);
+		if (!enemy_a)return;
 		CDamageObj* enemy_b = dynamic_cast<CDamageObj*>(b);
+		if (!enemy_b)return;
 		Vector v_a{
 			a->pos.x - b->pos.x,
 			a->pos.y - b->pos.y

@@ -26,7 +26,7 @@ int WeaponBaseItem::Action(const ObjList& base, ObjList& add_list)
 	for (auto& i : base)
 	{
 		//ƒvƒŒƒCƒ„[‚É“–‚½‚Á‚½ê‡
-		if (i->ID == (int)ObjID::PLAYER)
+		if (i->ID == (int)ObjID::PLAYER || i->ID == (int)ObjID::NETPLAYER)
 		{
 			if (HitCheck_Box(pos.x, pos.y, i->pos.x, i->pos.y, 32, 32))
 			{

@@ -130,6 +130,7 @@ void CServer::SendAll(const ObjList& base)
 	}
 
 	SetEnemyData(base, data);
+	SetBossData(base, data);
 
 	//接続している全プレイヤーへ送信
 	for (int i = 0; i < 4; i++) {

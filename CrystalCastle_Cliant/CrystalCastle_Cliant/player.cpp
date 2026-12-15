@@ -22,9 +22,8 @@ CPlayer::CPlayer(CMap* _map)
 
 	map = _map;
 
-	pri = 1;
-
 	ID = (int)ObjID::PLAYER;
+	pri = ID;
 
 	hp = maxHp = 10;
 	base_damage = 1;//Šî‘bUŒ‚—Í‚ğ1‚Éİ’è

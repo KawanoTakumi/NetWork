@@ -26,7 +26,7 @@ EnemyBase::EnemyBase(Point p, CMap* _map, int _ID, int _No, int _Hp)
 	pos = p;
 
 	ID = (int)ObjID::ENEMY;
-	pri = 2;
+	pri = ID;
 
 	//最初の移動方向を設定
 	switch (Range_Random_Number(0, 3))
@@ -171,7 +171,7 @@ int EnemyBase::Action(const ObjList& base, ObjList& add_base)
 		shoot_count++;
 	}
 
-	//HPがなくなった場合、オブジェクト解除
+	//HPがなくなった場合オブジェクト解除
 	if (hp <= 0) {
 		FLAG = false;
 	}
@@ -182,7 +182,6 @@ void EnemyBase::Draw()
 {
 	//描画位置を計算
 	Point draw_pos = CameraToScreen(pos, map->camera);
-	DrawFormatString(draw_pos.x, draw_pos.y, 0xffffff, "ID = %d", enemyID);
 	//体力ゲージ
 	DrawCustomHpBar(draw_pos, hp, maxHp,0xeeeeee,0x04ff08,50,5);
 

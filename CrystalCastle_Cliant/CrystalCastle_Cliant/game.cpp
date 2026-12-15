@@ -157,7 +157,7 @@ int CGame::UpDate(){
 		aliveBoss.insert(client.BOSS[i].bossID);
 
 		//該当するIDのボスを取得
-		BossBase* boss = FindBoss(client.ENEMY[i].enemyID);
+		BossBase* boss = FindBoss(client.BOSS[i].bossID);
 
 		if (!boss)
 		{
@@ -225,7 +225,6 @@ void CGame::Draw()
 
 	//デバッグ用
 	DrawFormatString(240, 0, GetColor(255, 255, 255), "Boss_Count = %d", G_BOSS_COUNT);
-	DrawFormatString(0,240,0xffffff,"id = %d",view_enemy_id);
 }
 
 CGame::~CGame()
@@ -235,13 +234,11 @@ CGame::~CGame()
 
 EnemyBase* CGame::FindEnemy(int id)
 {
-	view_enemy_id = id;
 	for (auto& obj : base) 
 	{
 		EnemyBase* enemy = dynamic_cast<EnemyBase*>(obj.get());
 		if(enemy)
 		{
-			view_enemy_id = enemy->enemyID;
 
 			//同じIDがある場合
 			if (enemy->enemyID == id)
@@ -258,7 +255,9 @@ BossBase* CGame::FindBoss(int id)
 		BossBase* boss = dynamic_cast<BossBase*>(obj.get());
 		if (boss)
 		{
-			if (boss->ID == id)
+
+			//同じIDがある場合
+			if (boss->bossID == id)
 				return dynamic_cast<BossBase*>(obj.get());
 		}
 	}
