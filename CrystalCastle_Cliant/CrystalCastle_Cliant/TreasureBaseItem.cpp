@@ -22,22 +22,32 @@ TreasureBaseItem::TreasureBaseItem(int _NoID,Point p,CMap* _map)
 		score_value = 1000;
 
 }
+TreasureBaseItem::TreasureBaseItem(int netID,int _NoID, Point p, CMap* _map)
+{
+	treasureID = netID;
+
+	pos = p;
+	treasure_ID = _NoID;
+	map = _map;
+	//念の為に設定
+	sprite.img = Resource::treasure_Img;
+	sprite.height = 32;
+	sprite.width = 32;
+	CutSprite(8, 3, treasure_ID);
+	ID = (int)ObjID::ITEM;
+
+	//IDの値毎にスコアの値を変える//仮
+	if (treasure_ID < 6)
+		score_value = 200;
+	else if (treasure_ID < 12)
+		score_value = 500;
+	else
+		score_value = 1000;
+
+}
 
 int TreasureBaseItem::Action(const ObjList& base, ObjList& add_base)
 {
-
-	for (auto& i : base)
-	{
-		//プレイヤーに当たった場合
-		if (i->ID == (int)ObjID::PLAYER)
-		{
-			if (HitCheck_Box(pos.x, pos.y, i->pos.x, i->pos.y, 32, 32))
-			{
-				GetTreasureItem();
-			}
-		}
-	}
-
 	return 0;
 }
 

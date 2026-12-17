@@ -43,6 +43,8 @@ enum class ObjID {
 	EFFECT,
 	SPAWN_EFFECT,
 	ITEM,
+	WEAPONITEM,
+	TREASUREITEM,
 	SEARCH,
 };
 

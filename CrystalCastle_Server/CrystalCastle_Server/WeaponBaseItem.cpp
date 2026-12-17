@@ -16,6 +16,8 @@ WeaponBaseItem::WeaponBaseItem(int _WeaponID,int _Weapon_No,Point p,CMap* _map)
 	//•Ší–ˆ‚ÉØ‚èæ‚èˆÊ’u‚ğ•ÏX‚·‚é
 	CutSprite(weapon_id,weapon_no);
 
+	ID = (int)ObjID::WEAPONITEM;
+
 	isPushE = CheckHitKey(KEY_INPUT_E);
 }
 

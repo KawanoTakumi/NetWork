@@ -80,20 +80,32 @@ void CClient::Receive()
 		memcpy_s(&data, sizeof(CNetDataAll), str, sizeof(CNetDataAll));
 
 		//プレイヤーデータ更新
-		for (int i = 0; i < 4; i++) {
+		for (int i = 0; i < PLAYER_NUM; i++) {
 			PLAYER[i] = data.player[i];
 		}
 
 		//敵情報更新
-		for (int i = 0; i < 256; i++)
+		for (int i = 0; i < ENEMY_NUM; i++)
 		{
 			ENEMY[i] = data.enemy[i];
 		}
 
 		//ボス情報更新
-		for (int i = 0; i < 4; i++)
+		for (int i = 0; i < BOSS_NUM; i++)
 		{
 			BOSS[i] = data.boss[i];
+		}
+
+		//武器情報更新
+		for (int i = 0; i < WEAPON_NUM; i++)
+		{
+			WEAPON[i] = data.weapon[i];
+		}
+
+		//宝物情報更新
+		for (int i = 0; i < TREASURE_NUM; i++)
+		{
+			TREASURE[i] = data.treasure[i];
 		}
 	}
 }

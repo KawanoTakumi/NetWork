@@ -1,5 +1,10 @@
 #pragma once
 #include "objBase.h"
+const int PLAYER_NUM{ 4 };
+const int ENEMY_NUM{ 256 };
+const int BOSS_NUM{ 4 };
+const int WEAPON_NUM{ 60 };
+const int TREASURE_NUM{ 100 };
 
 //IDを通知するデータ
 struct CJoinData {
@@ -82,6 +87,29 @@ struct BossData
 
 };
 
+//武器データ
+struct WeaponData
+{
+	//位置
+	Point pos{ 0,0 };
+	//武器のID
+	int weaponID{ -1 };
+	//武器種
+	int Weapon_ID{ -1 };
+	int Weapon_NO{ -1 };
+};
+
+//宝物データ
+struct TreasureData
+{
+	//位置
+	Point pos{ 0,0 };
+	//宝物のID
+	int treasureID{ -1 };
+	//宝物の種類
+	int Treasure_ID{ -1 };
+};
+
 //サーバーから送信するデータ
 struct CNetDataAll {
 	//プレイヤー情報
@@ -90,5 +118,8 @@ struct CNetDataAll {
 	EnemyData enemy[256];
 	//ボス情報
 	BossData boss[4];
-
+	//武器情報
+	WeaponData weapon[60];
+	//宝物情報
+	TreasureData treasure[100];
 };

@@ -8,13 +8,19 @@ public:
 	int myPlayerID{ -1 };
 
 	//接続中のプレイヤー情報
-	PlayerData PLAYER[4];
+	PlayerData PLAYER[PLAYER_NUM];
 	
 	//敵の情報
-	EnemyData ENEMY[256];
+	EnemyData ENEMY[ENEMY_NUM];
 
 	//ボスの情報
-	BossData BOSS[4];
+	BossData BOSS[BOSS_NUM];
+
+	//武器の情報
+	WeaponData WEAPON[WEAPON_NUM];
+
+	//宝物の情報
+	TreasureData TREASURE[TREASURE_NUM];
 
 	//ネットワークハンドル
 	int netHandle{ -1 };

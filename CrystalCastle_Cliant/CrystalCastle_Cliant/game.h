@@ -10,6 +10,8 @@
 #include "client.h"
 #include "EnemyBase.h"
 #include "BossBase.h"
+#include "WeaponBaseItem.h"
+#include "TreasureBaseItem.h"
 
 
 class CGame :public CScene
@@ -50,5 +52,7 @@ public:
 
 	EnemyBase* FindEnemy(int id);
 	BossBase* FindBoss(int id);
+	WeaponBaseItem* FindWeapon(int id);
+	TreasureBaseItem* FindTreasure(int id);
 	int view_enemy_id{ -1 };
 };

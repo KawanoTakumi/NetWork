@@ -4,6 +4,8 @@
 #include "function.h"
 #include "EnemyBase.h"
 #include "BossBase.h"
+#include "WeaponBaseItem.h"
+#include "TreasureBaseItem.h"
 
 //接続処理
 bool CServer::Accept(int port)
@@ -110,6 +112,29 @@ void CServer::SendAll(const ObjList& base)
 	//送信データ
 	CNetDataAll data{ 0 };
 
+	RecordSPlayerData(base);
+
+	//接続中のプレイヤー情報を送信データにコピー
+	for (int i = 0; i < 4; i++) {
+		data.player[i] = PLAYER[i].playerData;
+	}
+
+	SetEnemyData(base, data);
+	SetBossData(base, data);
+	SetWeaponData(base, data);
+	SetTreasureData(base, data);
+
+	//接続している全プレイヤーへ送信
+	for (int i = 0; i < 4; i++) {
+		//接続中の場合のみ送信
+		if (PLAYER[i].netHandle != -1) {
+			NetWorkSend(PLAYER[i].netHandle, (char*)&data, sizeof(CNetDataAll));
+		}
+	}
+}
+
+void CServer::RecordSPlayerData(const ObjList& base)
+{
 	//サーバーのプレイヤーをプレイヤー情報[0]に登録
 	CPlayer* p = dynamic_cast<CPlayer*>(Get_obj(base, (int)ObjID::PLAYER));
 	if (p) {
@@ -122,22 +147,6 @@ void CServer::SendAll(const ObjList& base)
 		PLAYER[0].playerData.damage = p->calc_damage;
 		PLAYER[0].playerData.attackCount = p->attackCount;
 		PLAYER[0].playerData.ShotDir = p->old_vec;
-	}
-
-	//接続中のプレイヤー情報を送信データにコピー
-	for (int i = 0; i < 4; i++) {
-		data.player[i] = PLAYER[i].playerData;
-	}
-
-	SetEnemyData(base, data);
-	SetBossData(base, data);
-
-	//接続している全プレイヤーへ送信
-	for (int i = 0; i < 4; i++) {
-		//接続中の場合のみ送信
-		if (PLAYER[i].netHandle != -1) {
-			NetWorkSend(PLAYER[i].netHandle, (char*)&data, sizeof(CNetDataAll));
-		}
 	}
 }
 
@@ -192,10 +201,57 @@ void CServer::SetBossData(const ObjList& base, CNetDataAll& data)
 	}
 }
 
+void CServer::SetWeaponData(const ObjList& base, CNetDataAll& data)
+{
+	int no = 0;
+
+	for (auto& obj : base)
+	{
+		WeaponBaseItem* weapon = dynamic_cast<WeaponBaseItem*>(obj.get());
+		if (!weapon)continue;
+		if (weapon->ID == (int)ObjID::WEAPONITEM) {
+			//管理用IDがまだ無ければ発行
+			if (weapon->weaponID == -1) {
+				weapon->weaponID = GetNextWeaponID();
+				//発行した敵を使用中として登録
+				aliveWeapon.insert(weapon->weaponID);
+			}
+			data.weapon[no].weaponID = weapon->weaponID;
+			data.weapon[no].pos = weapon->pos;
+			data.weapon[no].Weapon_ID = weapon->weapon_id;
+			data.weapon[no].Weapon_NO = weapon->weapon_no;
+			no++;
+		}
+	}
+}
+
+void CServer::SetTreasureData(const ObjList& base, CNetDataAll& data)
+{
+	int no = 0;
+
+	for (auto& obj : base)
+	{
+		TreasureBaseItem* treasure = dynamic_cast<TreasureBaseItem*>(obj.get());
+		if (!treasure)continue;
+		if (treasure->ID == (int)ObjID::TREASUREITEM) {
+			//管理用IDがまだ無ければ発行
+			if (treasure->treasureID == -1) {
+				treasure->treasureID = GetNextTreasureID();
+				//発行した敵を使用中として登録
+				aliveTreasure.insert(treasure->treasureID);
+			}
+			data.treasure[no].treasureID = treasure->treasureID;
+			data.treasure[no].pos = treasure->pos;
+			data.treasure[no].Treasure_ID = treasure->treasure_ID;
+			no++;
+		}
+	}
+}
+
 int CServer::GetNextEnemyID()
 {
 	//管理用敵のIDを発行
-	for (int i = 0; i < 256; i++)
+	for (int i = 0; i < ENEMY_NUM; i++)
 	{
 		//使用中でなければIDを発行
 		if (aliveEnemy.find(i) == aliveEnemy.end()) {
@@ -208,10 +264,36 @@ int CServer::GetNextEnemyID()
 int CServer::GetNextBossID()
 {
 	//管理用ボスIDを発行
-	for (int i = 0; i < 4; i++)
+	for (int i = 0; i < BOSS_NUM; i++)
 	{
 		//使用中でなければIDを発行
 		if (aliveBoss.find(i) == aliveBoss.end()) {
+			return i;
+		}
+	}
+	return -1;
+}
+
+int CServer::GetNextWeaponID()
+{
+	//管理用武器IDを発行
+	for (int i = 0; i < WEAPON_NUM; i++)
+	{
+		//使用中でなければIDを発行
+		if (aliveWeapon.find(i) == aliveWeapon.end()) {
+			return i;
+		}
+	}
+	return -1;
+}
+
+int CServer::GetNextTreasureID()
+{
+	//管理用武器IDを発行
+	for (int i = 0; i < TREASURE_NUM; i++)
+	{
+		//使用中でなければIDを発行
+		if (aliveTreasure.find(i) == aliveTreasure.end()) {
 			return i;
 		}
 	}

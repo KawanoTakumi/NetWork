@@ -11,7 +11,7 @@ TreasureBaseItem::TreasureBaseItem(int _NoID,Point p,CMap* _map)
 	sprite.height = 32;
 	sprite.width = 32;
 	CutSprite(8,3,treasure_ID);
-	ID = (int)ObjID::ITEM;
+	ID = (int)ObjID::TREASUREITEM;
 
 	//IDの値毎にスコアの値を変える//仮
 	if (treasure_ID < 6)
